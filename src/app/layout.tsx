@@ -15,9 +15,10 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Laku - Temukan Arketipe Hidupmu",
+  title: "Laku by Sastra Wening Studio - Temukan Arketipe Hidupmu",
   description: "Sistem identity discovery berbasis kalender Jawa yang membantu kamu memahami pola hidup dan energi dirimu.",
 };
+
 
 export default function RootLayout({
   children,

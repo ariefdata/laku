@@ -2,9 +2,11 @@
 
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
+import Link from "next/link";
 import { useDiscovery } from "@/context/DiscoveryContext";
 import { motion } from "framer-motion";
 import { Copy, Check } from "lucide-react";
+
 
 const HARI_MAP: Record<string, string> = {
   Sunday: "Minggu",
@@ -52,12 +54,15 @@ export default function ResultPage() {
 
   const handleCopy = () => {
     if (result) {
-      const text = `Arketipeku di Laku – Sastra Wening Studio:\n${result.name}`;
+      const shareUrl = typeof window !== "undefined" ? window.location.origin : "https://laku.studio";
+      const text = `Aku baru menemukan arketipeku di Laku: ${result.name}.\n"${result.identity_hook}"\n\nCek arketipe hidupmu di: ${shareUrl}`;
       navigator.clipboard.writeText(text);
       setCopied(true);
       setTimeout(() => setCopied(false), 2000);
     }
   };
+
+
 
   useEffect(() => {
     if (result || wukuData || artifactData || rawWeton) {
@@ -144,44 +149,40 @@ export default function ResultPage() {
           <motion.section variants={itemVariants} className="text-center space-y-6 px-6">
             <h3 className={`uppercase tracking-[0.2em] text-[10px] ${resolveAccentContrast(true, themeColors.accent)} opacity-60`}>Refleksi Jawabanmu</h3>
             
-            <div className="space-y-4 max-w-md mx-auto">
-              <p className="text-[#EDEAE3]/50 text-xs tracking-wide uppercase font-sans">Dari jawaban refleksimu terlihat bahwa:</p>
-              
-              <ul className="space-y-3 text-sm md:text-base font-serif italic text-[#EDEAE3]/80 leading-relaxed list-none">
-                {/* Answer 1: Social Reflection */}
-                {state.discoveryAnswers[0] && (
-                  <li>
-                    &bull; {state.discoveryAnswers[0] === "A" && "Kamu memiliki pendirian yang sangat kuat dan teguh terhadap prinsipmu."}
-                    {state.discoveryAnswers[0] === "B" && "Kamu memiliki kemampuan alami dalam membaca dinamika sosial di sekitarmu."}
-                    {state.discoveryAnswers[0] === "C" && "Kamu adalah penggerak yang mampu menginspirasi orang lain untuk segera bertindak."}
-                    {state.discoveryAnswers[0] === "D" && "Kehadiranmu membawa ketenangan yang sangat dibutuhkan oleh ruangan."}
-                  </li>
-                )}
+            <div className="space-y-4 max-w-md mx-auto relative group">
+              <div className="absolute -inset-4 bg-white/[0.02] rounded-lg blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
+              <div className="relative">
+                <p className="text-[#EDEAE3]/90 text-sm md:text-base font-serif italic leading-relaxed">
+                  "Dari jawabanmu terlihat bahwa {
+                    (() => {
+                      const a1 = state.discoveryAnswers[0];
+                      const a2 = state.discoveryAnswers[1];
+                      const a3 = state.discoveryAnswers[2];
+                      
+                      let text = "";
+                      if (a1 === "A") text += "kamu memiliki pendirian yang sangat teguh pada prinsipmu sendiri. ";
+                      else if (a1 === "B") text += "kamu sangat peka dalam membaca situasi sosial di sekitarmu. ";
+                      else if (a1 === "C") text += "kamu adalah penggerak yang tidak suka menunggu lama untuk bertindak. ";
+                      else if (a1 === "D") text += "kehadiranmu cenderung membawa ketenangan bagi orang lain. ";
 
-                {/* Answer 2: Stress Pattern */}
-                {state.discoveryAnswers[1] && (
-                  <li>
-                    &bull; {state.discoveryAnswers[1] === "A" && "Kamu cenderung mengamati dalam diam sebelum mengambil keputusan di tengah kekacauan."}
-                    {state.discoveryAnswers[1] === "B" && "Kamu lebih nyaman bergerak cepat dan mengambil tindakan nyata saat situasi mulai kacau."}
-                    {state.discoveryAnswers[1] === "C" && "Prioritas utamamu dalam krisis adalah memastikan semua orang tetap bersatu."}
-                    {state.discoveryAnswers[1] === "D" && "Kepalamu bekerja mencari pola logis untuk membedah masalah di tengah kebingungan."}
-                  </li>
-                )}
+                      if (a2 === "A") text += "Saat situasi mulai kacau, kamu memilih untuk tenang dan mengamati pola sebelum mengambil keputusan. ";
+                      else if (a2 === "B") text += "Dalam tekanan, kamu justru semakin termotivasi untuk langsung beraksi nyata. ";
+                      else if (a2 === "C") text += "Fokus utamamu adalah menjaga agar tim tetap solid meski dalam krisis. ";
+                      else if (a2 === "D") text += "Matamu sangat jeli melihat celah logika yang bisa diperbaiki di tengah kebingungan. ";
 
-                {/* Answer 3: Natural Strategy */}
-                {state.discoveryAnswers[2] && (
-                  <li>
-                    &bull; {state.discoveryAnswers[2] === "A" && "Strategi alamimu adalah membangun sistem yang kokoh agar kesalahan tidak terulang."}
-                    {state.discoveryAnswers[2] === "B" && "Kamu lebih suka menggunakan relasi dan pengaruh sosial untuk menyelesaikan hambatan."}
-                    {state.discoveryAnswers[2] === "C" && "Kamu sering mencoba pendekatan kreatif yang tidak terpikirkan oleh orang lain."}
-                    {state.discoveryAnswers[2] === "D" && "Kamu memiliki kesabaran untuk menunggu waktu yang paling tepat sebelum melangkah."}
-                  </li>
-                )}
-              </ul>
+                      if (a3 === "A") text += "Strategi terbaikmu adalah membangun pondasi yang kuat agar tidak mudah goyah.";
+                      else if (a3 === "B") text += "Kamu paling lihai menggunakan jaringan pertemanan untuk membuka pintu peluang.";
+                      else if (a3 === "C") text += "Kamu selalu punya cara kreatif yang di luar kotak pikiran orang kebanyakan.";
+                      else if (a3 === "D") text += "Ketekunanmu menunggu waktu yang tepat adalah senjata rahasia keberhasilanmu.";
 
-              <p className="text-[#EDEAE3]/40 text-[10px] tracking-widest uppercase font-sans pt-2">
-                Pola ini sering muncul pada archetype <span className="text-[#EDEAE3]/80 font-bold">{result.name}</span>.
-              </p>
+                      return text;
+                    })()
+                  }"
+                </p>
+                <p className="text-[#EDEAE3]/40 text-[10px] tracking-widest uppercase font-sans pt-6">
+                  Pola perilaku ini mengarah pada arketipe <span className="text-[#EDEAE3]/80 font-bold">{result.name}</span>.
+                </p>
+              </div>
             </div>
           </motion.section>
         )}
@@ -275,18 +276,18 @@ export default function ResultPage() {
 
             {/* 7. Action Buttons */}
             <motion.div variants={itemVariants} className="flex flex-col justify-center gap-4 pt-8 max-w-xs mx-auto">
-                <a 
-                  href="#" 
+                <Link 
+                  href="/discover/result/artifacts" 
                   className="flex items-center justify-center py-4 bg-[#EDEAE3] text-[#0E0E0E] hover:bg-gray-200 transition-colors rounded-sm text-xs tracking-[0.1em] uppercase font-sans font-medium"
                 >
-                    Lihat Artifact
-                </a>
+                    Lihat Variasi Artefak
+                </Link>
                 <button 
                   onClick={handleCopy}
                   className="flex items-center justify-center gap-2 py-4 border border-[#EDEAE3]/20 hover:bg-[#EDEAE3]/5 transition-colors rounded-sm text-xs tracking-[0.1em] uppercase font-sans text-[#EDEAE3]/80"
                 >
                     {copied ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
-                    {copied ? "Berhasil Disalin" : "Salin Hasil Arketipe"}
+                    {copied ? "Hasil Disalin" : "Bagikan Hasil"}
                 </button>
             </motion.div>
         </motion.section>

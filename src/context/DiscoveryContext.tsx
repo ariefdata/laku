@@ -19,10 +19,14 @@ interface DiscoveryContextType {
   setBirthdate: (date: Date) => void;
   addAnswer: (answer: "A" | "B") => void;
   resetAnswers: () => void;
-    setTheme: (theme: Theme) => void;
+  setTheme: (theme: Theme) => void;
   setResultData: (result: any, wukuData: any, artifactData: any, rawWeton?: any) => void;
   addDiscoveryAnswer: (answer: string) => void;
+  removeLastAnswer: () => void;
+  removeLastDiscoveryAnswer: () => void;
 }
+
+
 
 const initialState: DiscoveryState = {
   birthdate: null,
@@ -92,12 +96,28 @@ export const DiscoveryProvider = ({ children }: { children: ReactNode }) => {
     }));
   };
 
+  const removeLastAnswer = () => {
+    setState((prev) => ({
+      ...prev,
+      alignmentAnswers: prev.alignmentAnswers.slice(0, -1),
+    }));
+  };
+
+  const removeLastDiscoveryAnswer = () => {
+    setState((prev) => ({
+      ...prev,
+      discoveryAnswers: prev.discoveryAnswers.slice(0, -1),
+    }));
+  };
+
   return (
-    <DiscoveryContext.Provider value={{ state, setBirthdate, addAnswer, resetAnswers, setTheme, setResultData, addDiscoveryAnswer }}>
+    <DiscoveryContext.Provider value={{ state, setBirthdate, addAnswer, resetAnswers, setTheme, setResultData, addDiscoveryAnswer, removeLastAnswer, removeLastDiscoveryAnswer }}>
       {children}
     </DiscoveryContext.Provider>
   );
 };
+
+
 
 export const useDiscovery = () => {
   const context = useContext(DiscoveryContext);

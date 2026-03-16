@@ -11,14 +11,13 @@ import { generateAlignmentQuestions } from "../../../../lib/questions";
 
 export default function QuestionsFlow() {
   const router = useRouter();
-  const { addAnswer, state } = useDiscovery();
+  const { addAnswer, removeLastAnswer, state } = useDiscovery();
   const [currentQuestion, setCurrentQuestion] = useState(0);
 
   // Generate candidates and questions when birthdate exists
   const questionData = (() => {
     if (!state.birthdate) return null;
     
-    // Using try-catch just in case the data doesn't map correctly during development
     try {
         const cands = getCandidateArchetypes(state.birthdate);
         
@@ -34,19 +33,21 @@ export default function QuestionsFlow() {
     return null;
   })();
 
-  // If user navigated directly here without a birthdate or missing candidates, send them back
   if (!state.birthdate || !questionData) {
     if (typeof window !== "undefined") router.push("/discover/birthdate");
     return null;
   }
 
-  // Debug log to ensure state holds up during questions flow
-  console.log("Birthdate from context:", state.birthdate);
-  if (currentQuestion === 0) {
-    console.log("Alignment candidates:", questionData.candidates);
-  }
-
   const QUESTIONS = questionData.questions;
+
+  const handleBack = () => {
+    if (currentQuestion > 0) {
+      removeLastAnswer();
+      setCurrentQuestion((prev) => prev - 1);
+    } else {
+      router.push("/discover/birthdate");
+    }
+  };
 
   const handleSelect = (answerId: "A" | "B") => {
     addAnswer(answerId);
@@ -59,11 +60,21 @@ export default function QuestionsFlow() {
 
   const question = QUESTIONS[currentQuestion];
 
+
   return (
     <div className="w-full flex-1 flex flex-col justify-center min-h-[60vh] max-w-2xl mx-auto px-4 overflow-hidden relative">
-      <div className="mb-12 font-sans tracking-widest uppercase text-xs text-gray-400">
-        Penyelarasan {currentQuestion + 1} / {QUESTIONS.length}
+      <div className="mb-12 flex items-center justify-between">
+        <button 
+          onClick={handleBack}
+          className="text-xs tracking-widest uppercase text-gray-500 hover:text-white transition-colors duration-300 flex items-center gap-2"
+        >
+          ← Kembali
+        </button>
+        <div className="font-sans tracking-widest uppercase text-[10px] text-gray-600">
+          Penyelarasan {currentQuestion + 1} / {QUESTIONS.length}
+        </div>
       </div>
+
 
       <AnimatePresence mode="wait">
         <motion.div

@@ -9,7 +9,7 @@ import { discoveryQuestions } from "@/../lib/discoveryQuestions";
 
 export default function ReflectionFlow() {
   const router = useRouter();
-  const { addDiscoveryAnswer, state } = useDiscovery();
+  const { addDiscoveryAnswer, removeLastDiscoveryAnswer, state } = useDiscovery();
   const [currentQuestion, setCurrentQuestion] = useState(0);
 
   // If user navigated directly here without a birthdate, send them back
@@ -19,6 +19,15 @@ export default function ReflectionFlow() {
   }
 
   const QUESTIONS = discoveryQuestions;
+
+  const handleBack = () => {
+    if (currentQuestion > 0) {
+      removeLastDiscoveryAnswer();
+      setCurrentQuestion((prev) => prev - 1);
+    } else {
+      router.push("/discover/questions");
+    }
+  };
 
   const handleSelect = (answerValue: string) => {
     addDiscoveryAnswer(answerValue);
@@ -33,9 +42,18 @@ export default function ReflectionFlow() {
 
   return (
     <div className="w-full h-full flex flex-col justify-center min-h-[70vh] max-w-md mx-auto px-6 overflow-hidden relative">
-      <div className="mb-16 font-sans tracking-[0.3em] uppercase text-[10px] text-[#EDEAE3]/40 text-center">
-        Refleksi {currentQuestion + 1} / {QUESTIONS.length}
+      <div className="mb-12 flex items-center justify-between">
+        <button 
+          onClick={handleBack}
+          className="text-xs tracking-widest uppercase text-gray-500 hover:text-white transition-colors duration-300 flex items-center gap-2"
+        >
+          ← Kembali
+        </button>
+        <div className="font-sans tracking-[0.3em] uppercase text-[10px] text-[#EDEAE3]/40">
+          Refleksi {currentQuestion + 1} / {QUESTIONS.length}
+        </div>
       </div>
+
 
       <AnimatePresence mode="wait">
         <motion.div
