@@ -2,6 +2,8 @@
 
 import { createContext, useContext, useState, useEffect, ReactNode } from "react";
 import { Theme } from "@/../lib/archetypes";
+import { Generation, getGenerationFromBirthYear } from "@/../lib/generation";
+
 
 interface DiscoveryState {
   birthdate: Date | null;
@@ -12,6 +14,7 @@ interface DiscoveryState {
   artifactData: any | null; // Artifact
     rawWeton: { hari: string; pasaran: string; wuku: string } | null;
   discoveryAnswers: string[];
+  generation: Generation | null;
 }
 
 interface DiscoveryContextType {
@@ -37,6 +40,7 @@ const initialState: DiscoveryState = {
     artifactData: null,
   rawWeton: null,
   discoveryAnswers: [],
+  generation: null,
 };
 
 const DiscoveryContext = createContext<DiscoveryContextType | undefined>(undefined);
@@ -50,8 +54,14 @@ export const DiscoveryProvider = ({ children }: { children: ReactNode }) => {
   }, []);
 
   const setBirthdate = (date: Date) => {
-    setState((prev) => ({ ...prev, birthdate: date }));
+    const gen = getGenerationFromBirthYear(date.getFullYear());
+    setState((prev) => ({ 
+      ...prev, 
+      birthdate: date,
+      generation: gen
+    }));
   };
+
 
   const addAnswer = (answer: "A" | "B") => {
     setState((prev) => ({

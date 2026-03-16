@@ -70,11 +70,18 @@ export default function ReflectionFlow() {
           className="flex flex-col gap-12"
         >
           <div className="space-y-4">
-            <h3 className="font-sans text-[10px] uppercase tracking-[0.3em] text-[#EDEAE3]/30">Perjalanan Batin</h3>
+            <div className="space-y-2">
+              <h3 className="font-sans text-[10px] uppercase tracking-[0.3em] text-[#EDEAE3]/30">Perjalanan Batin</h3>
+              <p className="text-[10px] uppercase tracking-[0.2em] text-[#EDEAE3]/40 font-sans italic">
+                Tidak ada jawaban benar atau salah. <br />
+                Pilih yang paling terasa mirip dengan dirimu.
+              </p>
+            </div>
             <h2 className="font-serif text-3xl md:text-4xl tracking-wide leading-tight text-[#EDEAE3]/90">
               {question.text}
             </h2>
           </div>
+
 
           <div className="flex flex-col gap-4">
             {question.options.map((opt) => (

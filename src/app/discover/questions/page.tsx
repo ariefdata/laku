@@ -91,9 +91,17 @@ export default function QuestionsFlow() {
           transition={{ duration: 0.5, ease: "easeInOut" }}
           className="flex flex-col gap-12"
         >
-          <h2 className="font-serif text-3xl md:text-4xl tracking-wide leading-tight">
-            {question.text}
-          </h2>
+          <div className="space-y-4">
+            <p className="text-[10px] uppercase tracking-[0.2em] text-gray-500 font-sans italic opacity-60">
+              Tidak ada jawaban benar atau salah. <br />
+              Pilih yang paling terasa mirip dengan dirimu.
+            </p>
+            <h2 className="font-serif text-3xl md:text-4xl tracking-wide leading-tight">
+              {question.text}
+            </h2>
+          </div>
+
+
 
           <div className="flex flex-col gap-4">
             {question.options.map((opt) => (

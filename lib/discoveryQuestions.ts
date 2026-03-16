@@ -9,33 +9,69 @@ export interface DiscoveryQuestion {
 
 export const discoveryQuestions: DiscoveryQuestion[] = [
   {
-    id: "social-reflection",
-    text: "Orang paling sering mengatakan kamu:",
+    id: "social-style",
+    text: "Di dalam kelompok kamu biasanya terlihat sebagai orang yang:",
     options: [
-      { label: "Sulit digeser dari pendirianmu", value: "A" },
-      { label: "Mudah membaca situasi", value: "B" },
-      { label: "Sering mendorong orang lain bergerak", value: "C" },
-      { label: "Membuat suasana menjadi tenang", value: "D" }
+      {
+        label: "Punya pendirian kuat dan tidak mudah ikut arus",
+        value: "A"
+      },
+      {
+        label: "Cepat membaca situasi dan menyesuaikan diri",
+        value: "B"
+      },
+      {
+        label: "Mendorong orang lain untuk segera bergerak",
+        value: "C"
+      },
+      {
+        label: "Membuat suasana jadi lebih tenang dan nyaman",
+        value: "D"
+      }
     ]
   },
   {
-    id: "stress-pattern",
-    text: "Ketika situasi menjadi kacau kamu biasanya:",
+    id: "problem-response",
+    text: "Ketika situasi mulai kacau kamu biasanya:",
     options: [
-      { label: "Diam dan mengamati dulu", value: "A" },
-      { label: "Langsung mengambil tindakan", value: "B" },
-      { label: "Mencoba menyatukan orang-orang", value: "C" },
-      { label: "Mencari pola di balik masalah", value: "D" }
+      {
+        label: "Diam sebentar dan mengamati dulu",
+        value: "A"
+      },
+      {
+        label: "Langsung bergerak memperbaiki keadaan",
+        value: "B"
+      },
+      {
+        label: "Mencoba menenangkan dan menyatukan orang",
+        value: "C"
+      },
+      {
+        label: "Mencari pola masalahnya sebelum bertindak",
+        value: "D"
+      }
     ]
   },
   {
-    id: "natural-strategy",
+    id: "natural-approach",
     text: "Ketika menghadapi masalah besar kamu lebih sering:",
     options: [
-      { label: "Membangun sistem agar masalah tidak terulang", value: "A" },
-      { label: "Menggunakan relasi dan pengaruh", value: "B" },
-      { label: "Mencoba pendekatan kreatif", value: "C" },
-      { label: "Menunggu waktu yang tepat untuk bergerak", value: "D" }
+      {
+        label: "Membangun sistem agar masalah itu tidak terulang",
+        value: "A"
+      },
+      {
+        label: "Menggunakan relasi atau koneksi yang kamu punya",
+        value: "B"
+      },
+      {
+        label: "Mencoba pendekatan baru atau ide kreatif",
+        value: "C"
+      },
+      {
+        label: "Menunggu momen yang tepat sebelum bergerak",
+        value: "D"
+      }
     ]
   }
 ];

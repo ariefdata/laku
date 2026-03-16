@@ -6,38 +6,54 @@ export interface AlignmentQuestion {
   options: { value: "A" | "B"; label: string }[];
 }
 
-export const generateAlignmentQuestions = (A: Archetype, B: Archetype): AlignmentQuestion[] => {
+export const generateAlignmentQuestions = (
+  A: Archetype,
+  B: Archetype
+): AlignmentQuestion[] => {
   const result: AlignmentQuestion[] = [
     {
       id: "q1",
-      text: "Kalau menghadapi sesuatu yang baru kamu lebih sering:",
+      text: "Ketika berada di lingkungan baru kamu biasanya:",
       options: [
-        { value: "A", label: A.identity_signal },
-        { value: "B", label: B.identity_signal }
+        {
+          value: "A",
+          label: `lebih sering ${A.identity_signal}`
+        },
+        {
+          value: "B",
+          label: `lebih sering ${B.identity_signal}`
+        }
       ]
     },
     {
       id: "q2",
-      text: "Saat punya ide kamu biasanya:",
+      text: "Ketika kamu punya ide tentang sesuatu:",
       options: [
-        { value: "A", label: A.expression_style },
-        { value: "B", label: B.expression_style }
+        {
+          value: "A",
+          label: `biasanya kamu ${A.expression_style}`
+        },
+        {
+          value: "B",
+          label: `biasanya kamu ${B.expression_style}`
+        }
       ]
     },
     {
       id: "q3",
-      text: "Kalau ada masalah kamu cenderung:",
+      text: "Saat menghadapi masalah yang cukup rumit:",
       options: [
-        { value: "A", label: A.stress_pattern },
-        { value: "B", label: B.stress_pattern }
+        {
+          value: "A",
+          label: `kamu cenderung ${A.decision_pattern}`
+        },
+        {
+          value: "B",
+          label: `kamu cenderung ${B.decision_pattern}`
+        }
       ]
     }
   ];
-  
-  console.log("Alignment candidates:", {
-    current: A.name,
-    next: B.name
-  });
-  console.log("Generated questions:", result);
+
   return result;
 };

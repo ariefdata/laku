@@ -6,6 +6,8 @@ import Link from "next/link";
 import { useDiscovery } from "@/context/DiscoveryContext";
 import { motion } from "framer-motion";
 import { Copy, Check } from "lucide-react";
+import { getCopyByGeneration } from "../../../../lib/copy";
+
 
 
 const HARI_MAP: Record<string, string> = {
@@ -25,7 +27,7 @@ import { resolveAccentContrast } from "../../../../lib/ui/contrast";
 export default function ResultPage() {
   const router = useRouter();
   const { state, setResultData, setTheme } = useDiscovery();
-  const { result, wukuData, artifactData, rawWeton } = state;
+  const { result, wukuData, artifactData, rawWeton, generation } = state;
   const [copied, setCopied] = useState(false);
   const [isReady, setIsReady] = useState(false);
 
@@ -67,11 +69,15 @@ export default function ResultPage() {
   useEffect(() => {
     if (result || wukuData || artifactData || rawWeton) {
       console.log("Archetype result from context:", { result, wukuData, artifactData });
+      console.log("User Generation:", generation);
+      const copy = getCopyByGeneration(generation);
+      console.log("Effective Copy Layer:", copy);
+
       if (rawWeton) {
         console.log("Result weton:", { hari: rawWeton.hari, pasaran: rawWeton.pasaran, wuku: rawWeton.wuku });
       }
     }
-  }, [result, wukuData, artifactData, rawWeton]);
+  }, [result, wukuData, artifactData, rawWeton, generation]);
 
   if (!isReady || !result || !wukuData || !artifactData || !rawWeton) {
     return (
@@ -96,15 +102,15 @@ export default function ResultPage() {
 
   const itemVariants = {
     hidden: { opacity: 0, y: 15 },
-    visible: { 
-      opacity: 1, 
+    visible: {
+      opacity: 1,
       y: 0,
       transition: { duration: 0.6 }
     }
   };
 
   return (
-    <motion.div 
+    <motion.div
       variants={containerVariants}
       initial="hidden"
       animate="visible"
@@ -133,12 +139,12 @@ export default function ResultPage() {
       </motion.section>
 
       <div className="space-y-16 mt-8">
-        
+
         {/* 2. Mirror Insight */}
         <motion.section variants={itemVariants} className="text-center">
-            <p className="text-lg md:text-xl font-serif leading-relaxed tracking-wide text-[#EDEAE3]/90 max-w-xl mx-auto italic">
-              "{result.mirror_narrative}"
-            </p>
+          <p className="text-lg md:text-xl font-serif leading-relaxed tracking-wide text-[#EDEAE3]/90 max-w-xl mx-auto italic">
+            "{result.mirror_narrative}"
+          </p>
         </motion.section>
 
         {/* Divider */}
@@ -148,34 +154,37 @@ export default function ResultPage() {
         {state.discoveryAnswers && state.discoveryAnswers.length > 0 && (
           <motion.section variants={itemVariants} className="text-center space-y-6 px-6">
             <h3 className={`uppercase tracking-[0.2em] text-[10px] ${resolveAccentContrast(true, themeColors.accent)} opacity-60`}>Refleksi Jawabanmu</h3>
-            
+
             <div className="space-y-4 max-w-md mx-auto relative group">
               <div className="absolute -inset-4 bg-white/[0.02] rounded-lg blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
               <div className="relative">
                 <p className="text-[#EDEAE3]/90 text-sm md:text-base font-serif italic leading-relaxed">
-                  "Dari jawabanmu terlihat bahwa {
+                  "Dari jawabanmu terlihat {
                     (() => {
-                      const a1 = state.discoveryAnswers[0];
-                      const a2 = state.discoveryAnswers[1];
-                      const a3 = state.discoveryAnswers[2];
-                      
-                      let text = "";
-                      if (a1 === "A") text += "kamu memiliki pendirian yang sangat teguh pada prinsipmu sendiri. ";
-                      else if (a1 === "B") text += "kamu sangat peka dalam membaca situasi sosial di sekitarmu. ";
-                      else if (a1 === "C") text += "kamu adalah penggerak yang tidak suka menunggu lama untuk bertindak. ";
-                      else if (a1 === "D") text += "kehadiranmu cenderung membawa ketenangan bagi orang lain. ";
+                      const [a1, a2, a3] = state.discoveryAnswers;
 
-                      if (a2 === "A") text += "Saat situasi mulai kacau, kamu memilih untuk tenang dan mengamati pola sebelum mengambil keputusan. ";
-                      else if (a2 === "B") text += "Dalam tekanan, kamu justru semakin termotivasi untuk langsung beraksi nyata. ";
-                      else if (a2 === "C") text += "Fokus utamamu adalah menjaga agar tim tetap solid meski dalam krisis. ";
-                      else if (a2 === "D") text += "Matamu sangat jeli melihat celah logika yang bisa diperbaiki di tengah kebingungan. ";
+                      const part1: Record<string, string> = {
+                        A: "kamu termasuk orang yang cukup teguh dengan pendirianmu.",
+                        B: "kamu cukup cepat membaca situasi sosial di sekitarmu.",
+                        C: "kamu cenderung menjadi penggerak yang tidak suka terlalu lama menunggu.",
+                        D: "kehadiranmu sering membuat suasana menjadi lebih tenang."
+                      };
 
-                      if (a3 === "A") text += "Strategi terbaikmu adalah membangun pondasi yang kuat agar tidak mudah goyah.";
-                      else if (a3 === "B") text += "Kamu paling lihai menggunakan jaringan pertemanan untuk membuka pintu peluang.";
-                      else if (a3 === "C") text += "Kamu selalu punya cara kreatif yang di luar kotak pikiran orang kebanyakan.";
-                      else if (a3 === "D") text += "Ketekunanmu menunggu waktu yang tepat adalah senjata rahasia keberhasilanmu.";
+                      const part2: Record<string, string> = {
+                        A: "ketika situasi mulai kacau, kamu biasanya memilih mengamati dulu sebelum bergerak.",
+                        B: "dalam tekanan, kamu justru lebih terdorong untuk langsung mengambil tindakan.",
+                        C: "dalam situasi sulit kamu sering mencoba menjaga agar orang-orang tetap solid.",
+                        D: "kamu biasanya langsung mencoba memahami pola masalahnya."
+                      };
 
-                      return text;
+                      const part3: Record<string, string> = {
+                        A: "kamu juga cenderung membangun struktur yang kuat agar masalah yang sama tidak terulang.",
+                        B: "kamu cukup lihai menggunakan relasi atau koneksi untuk membuka jalan.",
+                        C: "kreativitas sering menjadi cara utamamu menemukan solusi.",
+                        D: "kamu cukup sabar menunggu momen yang tepat sebelum benar-benar bergerak."
+                      };
+
+                      return `${part1[a1] || ""} ${part2[a2] || ""} ${part3[a3] || ""}`;
                     })()
                   }"
                 </p>
@@ -218,28 +227,28 @@ export default function ResultPage() {
           <div className="flex flex-col items-center gap-3">
             <h4 className="font-serif text-3xl">{wukuData.name}</h4>
             <span className="inline-block px-3 py-1 bg-[#EDEAE3]/5 border border-[#EDEAE3]/10 text-[10px] tracking-widest uppercase rounded-sm mb-2 text-[#EDEAE3]/60">
-                {wukuData.life_motion}
+              {wukuData.life_motion}
             </span>
             <p className="font-sans text-sm leading-relaxed text-[#EDEAE3]/70 max-w-md">
-                {wukuData.description}
+              {wukuData.description}
             </p>
           </div>
         </motion.section>
 
         {/* 5. Potensi, Dinamika, Arah */}
         <motion.section variants={itemVariants} className="grid grid-cols-1 md:grid-cols-3 gap-10 text-center md:text-left pt-6">
-            <div className="space-y-4">
-                <h4 className={`font-sans uppercase tracking-[0.15em] text-[10px] ${resolveAccentContrast(true, themeColors.accent)} opacity-70`}>Sinyal Identitas</h4>
-                <p className="font-serif text-sm leading-relaxed text-[#EDEAE3]/80">{result.identity_signal}</p>
-            </div>
-            <div className="space-y-4">
-                <h4 className={`font-sans uppercase tracking-[0.15em] text-[10px] ${resolveAccentContrast(true, themeColors.accent)} opacity-70`}>Ketegangan Internal</h4>
-                <p className="font-serif text-sm leading-relaxed text-[#EDEAE3]/80">{result.inner_tension}</p>
-            </div>
-            <div className="space-y-4">
-                <h4 className={`font-sans uppercase tracking-[0.15em] text-[10px] ${resolveAccentContrast(true, themeColors.accent)} opacity-70`}>Arah Berkembang</h4>
-                <p className="font-serif text-sm leading-relaxed text-[#EDEAE3]/80">{result.growth_direction}</p>
-            </div>
+          <div className="space-y-4">
+            <h4 className={`font-sans uppercase tracking-[0.15em] text-[10px] ${resolveAccentContrast(true, themeColors.accent)} opacity-70`}>Sinyal Identitas</h4>
+            <p className="font-serif text-sm leading-relaxed text-[#EDEAE3]/80">{result.identity_signal}</p>
+          </div>
+          <div className="space-y-4">
+            <h4 className={`font-sans uppercase tracking-[0.15em] text-[10px] ${resolveAccentContrast(true, themeColors.accent)} opacity-70`}>Ketegangan Internal</h4>
+            <p className="font-serif text-sm leading-relaxed text-[#EDEAE3]/80">{result.inner_tension}</p>
+          </div>
+          <div className="space-y-4">
+            <h4 className={`font-sans uppercase tracking-[0.15em] text-[10px] ${resolveAccentContrast(true, themeColors.accent)} opacity-70`}>Arah Berkembang</h4>
+            <p className="font-serif text-sm leading-relaxed text-[#EDEAE3]/80">{result.growth_direction}</p>
+          </div>
         </motion.section>
 
         {/* Divider */}
@@ -247,49 +256,49 @@ export default function ResultPage() {
 
         {/* 6. Artifact Symbol */}
         <motion.section variants={itemVariants} className="space-y-8 pt-4 pb-12">
-            <div className="text-center">
-                <h3 className="uppercase tracking-[0.2em] text-[10px] text-[#EDEAE3]/40 mb-3">Simbol Identitas</h3>
-            </div>
-            
-            <div className="flex flex-col items-center p-8 md:p-10 border border-[#EDEAE3]/10 rounded-sm bg-gradient-to-b from-white/[0.02] to-transparent relative overflow-hidden">
-                <h4 className="font-serif text-3xl mb-8">{artifactData.name}</h4>
-                
-                <div className="grid grid-cols-3 gap-6 w-full max-w-sm mb-8 text-center divide-x divide-white/10">
-                    <div className="space-y-2">
-                        <div className="text-[#EDEAE3]/40 uppercase text-[9px] tracking-widest">Batu</div>
-                        <div className="text-sm font-sans text-[#EDEAE3]/80">{artifactData.stone}</div>
-                    </div>
-                    <div className="space-y-2">
-                        <div className="text-[#EDEAE3]/40 uppercase text-[9px] tracking-widest">Tali</div>
-                        <div className="text-sm font-sans text-[#EDEAE3]/80">{artifactData.cord}</div>
-                    </div>
-                    <div className="space-y-2">
-                        <div className="text-[#EDEAE3]/40 uppercase text-[9px] tracking-widest">Pola</div>
-                        <div className="text-sm font-sans text-[#EDEAE3]/80">{artifactData.pattern}</div>
-                    </div>
-                </div>
-                
-                <p className="font-serif text-sm md:text-base leading-relaxed text-[#EDEAE3]/70 italic text-center max-w-md">
-                    "{artifactData.meaning}"
-                </p>
+          <div className="text-center">
+            <h3 className="uppercase tracking-[0.2em] text-[10px] text-[#EDEAE3]/40 mb-3">Simbol Identitas</h3>
+          </div>
+
+          <div className="flex flex-col items-center p-8 md:p-10 border border-[#EDEAE3]/10 rounded-sm bg-gradient-to-b from-white/[0.02] to-transparent relative overflow-hidden">
+            <h4 className="font-serif text-3xl mb-8">{artifactData.name}</h4>
+
+            <div className="grid grid-cols-3 gap-6 w-full max-w-sm mb-8 text-center divide-x divide-white/10">
+              <div className="space-y-2">
+                <div className="text-[#EDEAE3]/40 uppercase text-[9px] tracking-widest">Batu</div>
+                <div className="text-sm font-sans text-[#EDEAE3]/80">{artifactData.stone}</div>
+              </div>
+              <div className="space-y-2">
+                <div className="text-[#EDEAE3]/40 uppercase text-[9px] tracking-widest">Tali</div>
+                <div className="text-sm font-sans text-[#EDEAE3]/80">{artifactData.cord}</div>
+              </div>
+              <div className="space-y-2">
+                <div className="text-[#EDEAE3]/40 uppercase text-[9px] tracking-widest">Pola</div>
+                <div className="text-sm font-sans text-[#EDEAE3]/80">{artifactData.pattern}</div>
+              </div>
             </div>
 
-            {/* 7. Action Buttons */}
-            <motion.div variants={itemVariants} className="flex flex-col justify-center gap-4 pt-8 max-w-xs mx-auto">
-                <Link 
-                  href="/discover/result/artifacts" 
-                  className="flex items-center justify-center py-4 bg-[#EDEAE3] text-[#0E0E0E] hover:bg-gray-200 transition-colors rounded-sm text-xs tracking-[0.1em] uppercase font-sans font-medium"
-                >
-                    Lihat Variasi Artefak
-                </Link>
-                <button 
-                  onClick={handleCopy}
-                  className="flex items-center justify-center gap-2 py-4 border border-[#EDEAE3]/20 hover:bg-[#EDEAE3]/5 transition-colors rounded-sm text-xs tracking-[0.1em] uppercase font-sans text-[#EDEAE3]/80"
-                >
-                    {copied ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
-                    {copied ? "Hasil Disalin" : "Bagikan Hasil"}
-                </button>
-            </motion.div>
+            <p className="font-serif text-sm md:text-base leading-relaxed text-[#EDEAE3]/70 italic text-center max-w-md">
+              "{artifactData.meaning}"
+            </p>
+          </div>
+
+          {/* 7. Action Buttons */}
+          <motion.div variants={itemVariants} className="flex flex-col justify-center gap-4 pt-8 max-w-xs mx-auto">
+            <Link
+              href="/discover/result/artifacts"
+              className="flex items-center justify-center py-4 bg-[#EDEAE3] text-[#0E0E0E] hover:bg-gray-200 transition-colors rounded-sm text-xs tracking-[0.1em] uppercase font-sans font-medium"
+            >
+              Lihat Variasi Artefak
+            </Link>
+            <button
+              onClick={handleCopy}
+              className="flex items-center justify-center gap-2 py-4 border border-[#EDEAE3]/20 hover:bg-[#EDEAE3]/5 transition-colors rounded-sm text-xs tracking-[0.1em] uppercase font-sans text-[#EDEAE3]/80"
+            >
+              {copied ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
+              {copied ? "Hasil Disalin" : "Bagikan Hasil"}
+            </button>
+          </motion.div>
         </motion.section>
       </div>
 

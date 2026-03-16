@@ -24,182 +24,232 @@ export const archetypes: Archetype[] = [
   {
     id: "radiant-harmony",
     name: "Radiant Harmony",
-    identity_hook: "The Social Catalyst",
-    behavioral_trigger: "kamu sering merasa lelah setelah hari yang ramai, padahal semua orang mengira kamu sangat menikmatinya karena kamu paling aktif menjaga suasana.",
-    recognition_moment: "orang sering mengira kamu haus perhatian. padahal kamu hanya ingin memastikan tidak ada orang yang merasa sendirian di ruangan itu.",
+    identity_hook: "Penjaga Suasana",
+    behavioral_trigger:
+      "kamu sering jadi orang yang mencairkan suasana ketika obrolan mulai terasa kaku.",
+    recognition_moment:
+      "orang kadang mengira kamu haus perhatian, padahal kamu hanya tidak ingin ada orang yang merasa sendirian di ruangan itu.",
     energy: "Radiant",
     motivation: "Harmony",
-    identity_signal: "menjaga suasana tetap positif",
-    expression_style: "membantu orang lain berdiskusi",
-    decision_pattern: "berdasarkan keutuhan lingkaran",
-    stress_pattern: "meredam api yang meluap",
-    mirror_narrative: "ketika sebuah obrolan mulai kaku, kamu adalah orang pertama yang melemparkan pertanyaan untuk mencairkan suasana. lingkunganmu melihatmu sebagai sosok yang ceria, padahal kamu sedang bekerja keras memastikan tidak ada ketegangan di antara mereka.",
-    inner_tension: "kamu membawa beban kebahagiaan orang lain di pundakmu,\ntakut jika cahayamu meredup, maka seluruh ruangan akan ikut mendingin,\nsehingga kamu sering kali lupa bagaimana caranya bersandar dan dipahami.",
-    growth_direction: "belajar untuk sesekali mematikan lampumu dan membiarkan orang lain menjagamu\nakan membantumu menyadari bahwa kamu dicintai karena dirimu sendiri,\nbukan hanya karena suasana yang kamu ciptakan.",
+    identity_signal: "peka terhadap perubahan suasana sosial",
+    expression_style: "membantu orang lain merasa nyaman berbicara",
+    decision_pattern: "menjaga keseimbangan hubungan dalam kelompok",
+    stress_pattern: "terlalu banyak memikirkan perasaan orang lain",
+    mirror_narrative:
+      "ketika percakapan mulai canggung, kamu biasanya jadi orang yang menghidupkan kembali suasana. banyak orang merasa lebih santai ketika kamu ada di sekitar mereka.",
+    inner_tension:
+      "karena sering menjaga suasana, kamu kadang merasa harus selalu terlihat ceria. padahal kamu juga butuh ruang untuk diam dan tidak mengurus semua orang.",
+    growth_direction:
+      "belajar tidak selalu menjadi penjaga suasana akan memberimu ruang bernapas. kamu tetap berarti bagi orang lain bahkan ketika kamu tidak sedang membuat semua orang merasa nyaman.",
     artifact_family: "balance",
     theme: "fire"
   },
   {
     id: "radiant-power",
     name: "Radiant Power",
-    identity_hook: "The Natural Commander",
-    behavioral_trigger: "kamu sering mengambil alih tanggung jawab saat situasi mulai kacau, meskipun tidak ada yang memintamu.",
-    recognition_moment: "orang sering berkata kamu haus kekuasaan. padahal kamu hanya tidak tahan melihat situasi yang berantakan tanpa arah.",
+    identity_hook: "Pemimpin Alami",
+    behavioral_trigger:
+      "ketika situasi mulai kacau, kamu sering langsung mengambil kendali tanpa diminta.",
+    recognition_moment:
+      "orang kadang mengira kamu haus kekuasaan, padahal kamu hanya tidak tahan melihat sesuatu berjalan tanpa arah.",
     energy: "Radiant",
     motivation: "Power",
-    identity_signal: "memimpin tim dengan kejelasan",
-    expression_style: "memandu dengan kejelasan",
-    decision_pattern: "berorientasi pada dampak besar",
-    stress_pattern: "mengambil kendali penuh",
-    mirror_narrative: "di tengah ketidakpastian, kamu secara alami melangkah maju sementara orang lain masih ragu. kamu menetapkan standar tinggi dan orang-orang cenderung mengikuti karena kamu memberikan kejelasan yang mereka butuhkan saat itu.",
-    inner_tension: "ada kesepian yang dalam di puncak kepemimpinanmu,\ndi mana kamu merasa harus selalu terlihat tak terpatahkan dan perkasa,\nkarena kamu takut jika kamu terlihat rapuh, maka semua orang akan ikut goyah.",
-    growth_direction: "menyadari bahwa kekuatan yang tulus juga lahir dari pengakuan akan kelemahan\nakan membuat pengikutmu merasa memiliki pemimpin manusiawi,\nbukan sekadar monumen batu yang dingin.",
+    identity_signal: "memberi arah jelas saat orang lain ragu",
+    expression_style: "memimpin dengan keputusan yang tegas",
+    decision_pattern: "fokus pada dampak besar dan hasil nyata",
+    stress_pattern: "merasa harus selalu memegang kendali",
+    mirror_narrative:
+      "ketika banyak orang masih ragu mengambil langkah, kamu biasanya sudah bergerak lebih dulu. orang mengikuti karena kamu memberi kejelasan di tengah kebingungan.",
+    inner_tension:
+      "menjadi orang yang paling kuat sering membuatmu merasa harus selalu terlihat tidak goyah. kadang kamu merasa tidak punya ruang untuk menunjukkan keraguanmu sendiri.",
+    growth_direction:
+      "menyadari bahwa pemimpin juga boleh terlihat manusiawi akan membuat orang semakin percaya padamu. kekuatan tidak selalu berarti harus selalu terlihat tak tergoyahkan.",
     artifact_family: "force",
     theme: "fire"
   },
   {
     id: "radiant-creation",
     name: "Radiant Creation",
-    identity_hook: "The Visionary Spark",
-    behavioral_trigger: "kamu sering mengabaikan cara lama demi mencoba metode baru yang menurutmu lebih efisien dan menarik.",
-    recognition_moment: "orang sering mengira kamu tidak fokus. padahal kamu sedang merakit ide yang jauh lebih menarik daripada realitas di depan mata.",
+    identity_hook: "Pemantik Ide",
+    behavioral_trigger:
+      "kamu sering mencoba cara baru bahkan ketika orang lain masih nyaman dengan cara lama.",
+    recognition_moment:
+      "orang kadang mengira kamu tidak fokus, padahal kamu sedang melihat kemungkinan yang belum terpikirkan oleh mereka.",
     energy: "Radiant",
     motivation: "Creation",
-    identity_signal: "suka mencoba cara-cara baru",
-    expression_style: "mewujudkan imajinasi",
-    decision_pattern: "berdasarkan intuisi visual",
-    stress_pattern: "frustrasi pada batasan nyata",
-    mirror_narrative: "ketika orang lain bekerja sesuai prosedur, kamu selalu menemukan celah untuk menambahkan sentuhan unik. kamu sering merasa tidak puas dengan hasil 'biasa saja' dan akan terus mengolah idemu sampai ia memiliki nyawanya sendiri.",
-    inner_tension: "kamu sering kali merasa terperangkap dalam realitas yang terlalu lambat,\ndi mana keterbatasan teknis dan fisik terus-menerus mencoba memadamkan\napi kreativitasmu yang ingin meledak keluar tanpa batas.",
-    growth_direction: "belajar untuk mencintai proses mendaratkan ide ke bumi yang padat\nakan membantumu membangun karya yang tidak hanya indah dipandang,\ntapi juga kokoh untuk diwariskan pada masa depan.",
+    identity_signal: "suka bereksperimen dengan cara baru",
+    expression_style: "mengubah ide menjadi sesuatu yang unik",
+    decision_pattern: "berdasarkan intuisi dan imajinasi",
+    stress_pattern: "frustrasi ketika ide tidak bisa diwujudkan",
+    mirror_narrative:
+      "kamu jarang puas dengan hasil yang biasa saja. selalu ada dorongan untuk menambahkan sesuatu yang berbeda agar sebuah ide terasa lebih hidup.",
+    inner_tension:
+      "kepalamu penuh dengan ide, tapi realitas sering berjalan lebih lambat dari yang kamu bayangkan. itu kadang membuatmu merasa terjebak di antara kreativitas dan keterbatasan.",
+    growth_direction:
+      "belajar menikmati proses mewujudkan ide sedikit demi sedikit akan membuat karyamu tidak hanya menarik, tetapi juga benar-benar bisa berdampak di dunia nyata.",
     artifact_family: "craft",
     theme: "fire"
   },
   {
     id: "radiant-adaptation",
     name: "Radiant Adaptation",
-    identity_hook: "The Opportunity Seeker",
-    behavioral_trigger: "kamu sering berganti rencana di menit terakhir karena melihat celah yang lebih menjanjikan untuk segera dikerjakan.",
-    recognition_moment: "orang sering menganggap kamu sulit berkomitmen. padahal kamu hanya tidak ingin membuang energimu pada hal yang sudah tidak lagi memberikan hasil.",
+    identity_hook: "Pembaca Peluang",
+    behavioral_trigger:
+      "kamu sering mengubah rencana ketika melihat peluang yang lebih menarik muncul.",
+    recognition_moment:
+      "orang kadang mengira kamu tidak konsisten, padahal kamu hanya tidak ingin terjebak pada sesuatu yang sudah tidak relevan.",
     energy: "Radiant",
     motivation: "Adaptation",
-    identity_signal: "kelincahan cahaya",
-    expression_style: "menembus celah situasi",
-    decision_pattern: "berbasis peluang momen",
-    stress_pattern: "bergerak lebih cepat",
-    mirror_narrative: "saat rencana mendadak berubah, kamu adalah orang yang paling cepat menyesuaikan langkah. kamu tidak terbebani oleh kesalahan masa lalu dan lebih tertarik pada apa yang bisa kamu lakukan detik ini juga untuk tetap bergerak.",
-    inner_tension: "kamu takut jika kamu berhenti bergerak, kamu akan kehilangan kilaumu,\nsehingga kamu sering kali melarikan diri dari ketenangan yang sebenarnya\nperlu kamu peluk untuk memulihkan energi yang terus-menerus terpancar.",
-    growth_direction: "menemukan satu titik tetap untuk berlabuh sejenak tanpa rasa takut tertinggal\nakan memberimu kedalaman pengalaman yang tak akan pernah kamu temukan\njika hanya terus berlari mengejar matahari.",
+    identity_signal: "cepat membaca peluang dalam situasi baru",
+    expression_style: "bergerak cepat mengikuti momentum",
+    decision_pattern: "memilih jalur yang paling membuka peluang",
+    stress_pattern: "sulit berhenti bergerak",
+    mirror_narrative:
+      "ketika situasi berubah mendadak, kamu biasanya orang yang paling cepat menyesuaikan diri. kamu melihat perubahan sebagai kesempatan, bukan masalah.",
+    inner_tension:
+      "karena selalu bergerak mencari peluang baru, kamu kadang merasa sulit benar-benar berhenti dan merasa tenang di satu tempat.",
+    growth_direction:
+      "memberi dirimu ruang untuk berlabuh sejenak akan membantumu menemukan kedalaman pengalaman, bukan hanya kecepatan perjalanan.",
     artifact_family: "flow",
     theme: "fire"
   },
   {
     id: "radiant-insight",
     name: "Radiant Insight",
-    identity_hook: "The Truth Seeker",
-    behavioral_trigger: "kamu sering menyebutkan masalah inti yang semua orang coba hindari untuk dibahas secara terbuka.",
-    recognition_moment: "orang sering menganggapmu terlalu jujur atau tanpa filter. padahal kamu hanya mengatakan apa yang memang sudah jelas terjadi tapi diabaikan semua orang.",
+    identity_hook: "Pengungkap Inti",
+    behavioral_trigger:
+      "kamu sering langsung menunjuk inti masalah yang sebenarnya ingin dihindari orang lain.",
+    recognition_moment:
+      "orang kadang menganggapmu terlalu blak-blakan, padahal kamu hanya mengatakan apa yang sebenarnya sudah jelas terjadi.",
     energy: "Radiant",
     motivation: "Insight",
-    identity_signal: "menjelaskan masalah yang rumit",
-    expression_style: "membuka mata batin",
+    identity_signal: "mampu melihat inti masalah dengan cepat",
+    expression_style: "menjelaskan hal rumit dengan sederhana",
     decision_pattern: "berdasarkan kejelasan esensi",
-    stress_pattern: "mencari kebenaran mutlak",
-    mirror_narrative: "ketika orang lain terjebak dalam perdebatan detail, kamu muncul dengan satu kalimat yang membedah inti masalahnya. kamu melihat pola besar di tengah kekacauan, membuat solusi rumit terasa sangat sederhana di tanganmu.",
-    inner_tension: "ketajamanmu sering kali membuatmu terlihat dingin atau terlalu jujur,\nkarena kamu sulit untuk berkompromi dengan kebohongan manis yang diperlukan,\nmembuatmu sering merasa terasing di tengah mereka yang lebih suka menutup mata.",
-    growth_direction: "belajar untuk menyampaikan kebenaran dengan kelembutan yang membalut perih\nakan membuat wawasanmu lebih mudah diterima oleh hati yang sedang terluka,\ntanpa harus kehilangan kejujuran sedikit pun.",
+    stress_pattern: "terlalu keras pada ketidakjujuran",
+    mirror_narrative:
+      "ketika orang lain sibuk memperdebatkan detail kecil, kamu biasanya melihat gambaran besarnya. satu kalimatmu kadang cukup untuk membuat semua orang menyadari apa yang sebenarnya terjadi.",
+    inner_tension:
+      "kejujuranmu kadang terasa terlalu tajam bagi sebagian orang. itu bisa membuatmu terlihat dingin meskipun sebenarnya kamu hanya ingin semuanya jelas.",
+    growth_direction:
+      "menyampaikan kebenaran dengan cara yang lebih lembut akan membuat wawasanmu lebih mudah diterima tanpa kehilangan kejujurannya.",
     artifact_family: "signal",
     theme: "fire"
   },
 
   // SENIN — Reflective Energy (Theme: flow)
-    {
+  {
     id: "reflective-harmony",
     name: "Reflective Harmony",
-    identity_hook: "The Silent Mirror",
-    behavioral_trigger: "kamu sering diam saat rapat bukan karena tidak punya ide, tapi karena sedang sibuk membaca suasana hati orang lain.",
-    recognition_moment: "orang sering berpikir kamu pemalu. padahal kamu sebenarnya sedang sangat sibuk 'merasakan' suasana sebelum memutuskan untuk bicara.",
+    identity_hook: "Pembaca Suasana",
+    behavioral_trigger:
+      "kamu sering lebih banyak diam saat diskusi karena sedang membaca suasana dan perasaan orang lain.",
+    recognition_moment:
+      "orang kadang mengira kamu pemalu, padahal kamu sebenarnya sedang memperhatikan banyak hal yang tidak mereka sadari.",
     energy: "Reflective",
     motivation: "Harmony",
-    identity_signal: "memahami perasaan orang lain",
-    expression_style: "menyelami suasana",
-    decision_pattern: "berbasis empati mendalam",
-    stress_pattern: "menyerap ketegangan sekitar",
-    mirror_narrative: "kamu menyadari perubahan terkecil di raut wajah orang lain saat konflik mulai memanas. kamu lebih suka mendengarkan dan memberikan respon menenangkan daripada beradu argumen dengan suara keras.",
-    inner_tension: "kamu sering kali menjadi spons yang menyerap semua kesedihan dan beban orang lain,\nsampai telagamu sendiri menjadi keruh dan kamu lupa bagaimana caranya membuang\nendapan emosi yang bukan merupakan bagian dari dirimu.",
-    growth_direction: "membangun batas yang sehat antara empatimu dan masalah dunia luar\nakan menjagamu agar tidak tenggelam dalam lautan perasaan yang tak berujung,\nmembiarkanmu tetap jernih untuk terus memantulkan keindahan.",
+    identity_signal: "peka terhadap emosi dan suasana sekitar",
+    expression_style: "mendengarkan dengan penuh perhatian",
+    decision_pattern: "mempertimbangkan perasaan semua orang",
+    stress_pattern: "menyerap emosi orang lain terlalu dalam",
+    mirror_narrative:
+      "kamu sering menjadi orang yang paling peka terhadap perubahan kecil dalam suasana kelompok. bahkan sebelum konflik terlihat jelas, kamu biasanya sudah merasakannya lebih dulu.",
+    inner_tension:
+      "karena terlalu peka terhadap perasaan orang lain, kamu kadang membawa pulang beban emosi yang sebenarnya bukan milikmu.",
+    growth_direction:
+      "belajar menjaga batas emosional akan membantumu tetap empatik tanpa harus ikut tenggelam dalam masalah semua orang.",
     artifact_family: "balance",
     theme: "flow"
   },
   {
     id: "reflective-power",
     name: "Reflective Power",
-    identity_hook: "The Subtle Strategist",
-    behavioral_trigger: "kamu sering memberikan saran kecil yang kemudian terbukti benar beberapa hari setelahnya.",
-    recognition_moment: "orang sering menganggapmu misterius. padahal kamu hanya tidak merasa perlu memamerkan rencana sebelum saatnya bertindak.",
+    identity_hook: "Pengamat Strategis",
+    behavioral_trigger:
+      "kamu sering memperhatikan situasi cukup lama sebelum akhirnya memberi komentar yang langsung mengenai inti.",
+    recognition_moment:
+      "orang kadang menganggapmu misterius, padahal kamu hanya tidak merasa perlu bicara sebelum memahami situasinya dengan jelas.",
     energy: "Reflective",
     motivation: "Power",
-    identity_signal: "kekuatan pasang surut",
-    expression_style: "menggerakkan dari kedalaman",
-    decision_pattern: "berbasis intuisi tajam",
-    stress_pattern: "mengamati dengan waspada",
-    mirror_narrative: "kamu jarang mendominasi percakapan, namun ketika kamu akhirnya bicara, semua orang berhenti mendengarkan. ada otoritas alami dalam ketenanganmu yang membuat orang lain merasa kamu sudah melihat jauh ke depan.",
-    inner_tension: "ada badai yang sering kali kamu simpan rapat-rapat di bawah permukaan,\nkarena kamu merasa tidak boleh ada satu pun orang yang melihat retakanmu,\nmembuatmu sering kali merasa tertekan oleh ekspektasi 'kekuatan' yang kamu ciptakan.",
-    growth_direction: "belajar untuk sesekali menunjukkan riak di permukaan—kejujuran akan rasa lelahmu—\nakan membuat orang lain lebih mencintaimu sebagai manusia,\nbukan hanya mengagumimu sebagai kekuatan alam yang tak terjangkau.",
+    identity_signal: "membaca situasi sebelum bertindak",
+    expression_style: "menggerakkan situasi dengan langkah yang tenang",
+    decision_pattern: "berdasarkan pengamatan mendalam",
+    stress_pattern: "terlalu menahan diri sebelum bertindak",
+    mirror_narrative:
+      "kamu jarang berbicara terlalu cepat. tapi ketika akhirnya menyampaikan sesuatu, orang biasanya langsung memperhatikannya karena kamu sudah melihat lebih jauh dari mereka.",
+    inner_tension:
+      "kamu sering merasa harus selalu terlihat tenang dan terkendali, bahkan ketika sebenarnya kamu juga sedang merasa lelah.",
+    growth_direction:
+      "membiarkan orang lain melihat sisi manusiawimu akan membuat hubungan terasa lebih hangat, bukan hanya penuh rasa hormat.",
     artifact_family: "force",
     theme: "flow"
   },
   {
     id: "reflective-creation",
     name: "Reflective Creation",
-    identity_hook: "The Dream Architect",
-    behavioral_trigger: "kamu butuh waktu sendirian yang sangat lama untuk bisa melahirkan sesuatu yang benar-benar bermakna.",
-    recognition_moment: "orang sering merasa kamu lambat atau kurang produktif. padahal kamu hanya butuh ruang tenang untuk bisa melahirkan sesuatu yang benar-benar berkualitas.",
+    identity_hook: "Perancang Dalam Diam",
+    behavioral_trigger:
+      "kamu sering membutuhkan waktu sendirian untuk memikirkan sesuatu sebelum menghasilkan karya terbaikmu.",
+    recognition_moment:
+      "orang kadang mengira kamu lambat bekerja, padahal kamu sedang menunggu sampai idemu benar-benar matang.",
     energy: "Reflective",
     motivation: "Creation",
-    identity_signal: "penenun imajinasi",
-    expression_style: "mewujudkan dunia dalam",
-    decision_pattern: "berdasarkan harmoni rasa",
-    stress_pattern: "tenggelam dalam lamunan",
-    mirror_narrative: "setiap kali kamu menciptakan sesuatu, selalu ada kedalaman emosional yang sulit ditiru orang lain. kamu tidak suka terburu-buru dan lebih suka menunggu sampai 'rasa' itu benar-benar tepat di dalam dirimu.",
-    inner_tension: "kamu sering kali merasa terlalu halus untuk dunia yang serba cepat dan menuntut ini,\nmembuatmu sering ingin bersembunyi dalam gua imajinasimu sendiri\ndan tidak keluar karena takut keindahanmu akan dirusak oleh tangan-tangan kasar.",
-    growth_direction: "menemukan keberanian untuk memamerkan duniamu yang rapuh namun indah\nkepada orang banyak akan memberimu rasa percaya diri bahwa apa yang kamu rasa\nadalah hadiah yang sangat berharga bagi dunia yang sedang buta.",
+    identity_signal: "menciptakan sesuatu dari proses refleksi yang dalam",
+    expression_style: "mengubah pengalaman batin menjadi karya",
+    decision_pattern: "berdasarkan rasa dan makna",
+    stress_pattern: "terlalu lama tenggelam dalam pikiran sendiri",
+    mirror_narrative:
+      "kamu jarang terburu-buru dalam menciptakan sesuatu. bagi kamu, kualitas dan kedalaman jauh lebih penting daripada sekadar kecepatan.",
+    inner_tension:
+      "kadang kamu merasa dunia berjalan terlalu cepat sementara prosesmu membutuhkan waktu lebih lama untuk berkembang.",
+    growth_direction:
+      "belajar membagikan hasil karyamu lebih awal akan membantumu melihat bahwa prosesmu yang dalam justru adalah kekuatan yang tidak dimiliki semua orang.",
     artifact_family: "craft",
     theme: "flow"
   },
   {
     id: "reflective-adaptation",
     name: "Reflective Adaptation",
-    identity_hook: "The Liquid Navigator",
-    behavioral_trigger: "kamu bisa masuk ke kelompok baru dengan tenang dan segera diterima tanpa harus memaksakan diri.",
-    recognition_moment: "orang sering menganggap kamu tidak punya pendirian tetap. padahal itu adalah mekanisme pertahananmu agar tetap aman di lingkungan apa pun.",
+    identity_hook: "Penyesuai Halus",
+    behavioral_trigger:
+      "kamu biasanya mengamati dulu dinamika kelompok sebelum benar-benar menunjukkan dirimu.",
+    recognition_moment:
+      "orang kadang mengira kamu tidak punya pendirian, padahal kamu hanya sedang menyesuaikan diri agar situasi tetap nyaman.",
     energy: "Reflective",
     motivation: "Adaptation",
-    identity_signal: "aliran yang menyusup",
-    expression_style: "menyesuaikan bentuk batin",
-    decision_pattern: "mengikuti arus intuisi",
-    stress_pattern: "kehilangan pegangan diri",
-    mirror_narrative: "kamu memiliki kemampuan luar biasa untuk 'nyambung' dengan orang dari berbagai latar belakang. kamu masuk ke kelompok baru dengan mengamati dulu, lalu perlahan menyesuaikan bahasamu agar setara dengan mereka.",
-    inner_tension: "karena kamu bisa menjadi apa saja bagi siapa saja, kamu sering kali merasa hampa,\nseolah-olah kamu hanyalah cermin yang memantulkan wajah-wajah lain\ntanpa pernah benar-benar tahu bagaimana rupa wajahmu yang sesungguhnya.",
-    growth_direction: "menemukan satu kebenaran pribadi yang tidak akan kamu ubah demi siapa pun\nakan menjadi jangkar yang menjagamu agar tidak hanyut dan menghilang\ndi tengah samudera identitas yang terus berubah-ubah.",
+    identity_signal: "mudah menyesuaikan diri dengan lingkungan baru",
+    expression_style: "mengikuti ritme orang lain secara halus",
+    decision_pattern: "membaca situasi sebelum mengambil posisi",
+    stress_pattern: "kehilangan rasa diri sendiri",
+    mirror_narrative:
+      "kamu bisa masuk ke lingkungan baru dengan cukup cepat karena kamu peka terhadap bagaimana orang-orang di sana berinteraksi.",
+    inner_tension:
+      "karena mudah menyesuaikan diri, kamu kadang merasa sulit mengetahui mana bagian dari dirimu yang benar-benar asli.",
+    growth_direction:
+      "menemukan satu nilai pribadi yang tidak berubah akan membantumu tetap stabil di tengah berbagai lingkungan yang berbeda.",
     artifact_family: "flow",
     theme: "flow"
   },
   {
     id: "reflective-insight",
     name: "Reflective Insight",
-    identity_hook: "The Depth Observer",
-    behavioral_trigger: "kamu sering mengetahui seseorang sedang tidak jujur hanya dari perubahan kecil di getaran suara mereka.",
-    recognition_moment: "orang sering menganggapmu terlalu serius. padahal kamu sedang memperhatikan detail personal yang luput dari pandangan orang kebanyakan.",
+    identity_hook: "Pengamat Kedalaman",
+    behavioral_trigger:
+      "kamu sering memperhatikan detail kecil dalam perilaku orang lain yang biasanya terlewat.",
+    recognition_moment:
+      "orang kadang menganggapmu terlalu serius, padahal kamu hanya melihat lapisan yang lebih dalam dari apa yang sedang terjadi.",
     energy: "Reflective",
     motivation: "Insight",
-    identity_signal: "pembaca rahasia alam",
-    expression_style: "menerjemahkan makna sunyi",
-    decision_pattern: "berdasarkan penglihatan dalam",
-    stress_pattern: "menyelam lebih dalam",
-    mirror_narrative: "ketika orang lain sibuk membicarakan hal-hal remeh, kamu cenderung terdiam karena sedang memikirkan alasan mendasar kenapa hal itu terjadi. kamu memiliki rasa ingin tahu yang sangat dalam tentang sisi gelap manusia yang jarang dibahas.",
-    inner_tension: "kamu sering kali melihat sisi gelap dari segala sesuatu dengan sangat jelas,\nyang membuatmu mudah menjadi sinis atau kehilangan harapan pada manusia,\nseolah-olah kamu membawa beban pengetahuan yang terlalu berat untuk disuarakan.",
-    growth_direction: "belajar untuk kembali ke permukaan dan membawa mutiara wawasanmu untuk menerangi\nakan membantumu merasa bahwa perjalananmu ke kedalaman yang menyakitkan\ntidak sia-sia dan bisa menjadi obat bagi mereka yang ketakutan.",
+    identity_signal: "melihat pola psikologis yang tersembunyi",
+    expression_style: "memahami makna di balik perilaku",
+    decision_pattern: "berdasarkan pemahaman mendalam",
+    stress_pattern: "terlalu tenggelam dalam analisis",
+    mirror_narrative:
+      "ketika orang lain melihat kejadian biasa, kamu sering melihat cerita yang lebih dalam di baliknya. kamu memahami motif dan emosi yang tidak selalu terlihat di permukaan.",
+    inner_tension:
+      "melihat terlalu banyak sisi dari suatu hal kadang membuatmu sulit merasa benar-benar ringan.",
+    growth_direction:
+      "belajar membawa wawasanmu kembali ke percakapan sederhana akan membuat pemahamanmu lebih bermanfaat bagi orang lain.",
     artifact_family: "signal",
     theme: "flow"
   },
@@ -208,90 +258,115 @@ export const archetypes: Archetype[] = [
   {
     id: "driven-harmony",
     name: "Driven Harmony",
-    identity_hook: "The Momentum Starter",
-    behavioral_trigger: "kamu sering 'ngegas' saat mengajak orang lain bergerak karena tidak tahan melihat waktu terbuang untuk diskusi.",
-    recognition_moment: "orang sering mengira kamu terlalu memaksa. padahal kamu hanya tidak tahan melihat potensi besar terbuang sia-sia karena terlalu banyak wacana.",
+    identity_hook: "Penggerak Tim",
+    behavioral_trigger:
+      "kamu sering menjadi orang yang mendorong tim untuk mulai bergerak ketika diskusi terlalu lama tanpa keputusan.",
+    recognition_moment:
+      "orang kadang merasa kamu terlalu memaksa, padahal kamu hanya ingin memastikan sesuatu benar-benar berjalan.",
     energy: "Driven",
     motivation: "Harmony",
-    identity_signal: "pemicu gerak bersama",
-    expression_style: "menginspirasi aksi kolektif",
-    decision_pattern: "berdasarkan momentum sosial",
-    stress_pattern: "mendorong perubahan cepat",
-    mirror_narrative: "saat tim terjebak dalam diskusi yang berputar-putar, kamu biasanya menjadi orang pertama yang mengajak mereka melakukan satu langkah nyata. kamu ingin pembicaraan membuahkan hasil, bukan sekadar kenyamanan berbincang.",
-    inner_tension: "energimu yang meluap-luap adalah motor bagi banyak orang, namun terkadang kamu merasa frustrasi\nsaat orang lain tidak bisa mengikuti ritme larimu, membuatmu bertanya-tanya\napakah kamu yang terlalu cepat atau dunia yang terlalu lambat untuk mengimbangi visimu.",
-    growth_direction: "menemukan keindahan dalam langkah kaki yang pelan namun serempak akan memberimu\nkepuasan yang tidak bisa diberikan oleh lari maraton sendirian, karena perubahan yang\npaling abadi adalah perubahan yang dirajut dengan kesabaran kolektif.",
+    identity_signal: "menggerakkan orang untuk bertindak bersama",
+    expression_style: "mendorong tim agar tidak terjebak dalam wacana",
+    decision_pattern: "berdasarkan momentum kelompok",
+    stress_pattern: "frustrasi ketika semua berjalan terlalu lambat",
+    mirror_narrative:
+      "kamu tidak suka melihat ide hanya berhenti di pembicaraan. ketika orang lain masih berdiskusi, kamu biasanya sudah ingin mencoba langkah pertama.",
+    inner_tension:
+      "energi besarmu sering membuatmu merasa sendirian ketika orang lain tidak memiliki kecepatan yang sama.",
+    growth_direction:
+      "belajar menyesuaikan ritme dengan orang lain akan membuat energimu lebih mudah diikuti oleh tim.",
     artifact_family: "balance",
     theme: "fire"
   },
   {
     id: "driven-power",
     name: "Driven Power",
-    identity_hook: "The Unstoppable Force",
-    behavioral_trigger: "kamu sering menolak untuk berhenti meskipun orang lain sudah menyerah pada rintangan yang sama.",
-    recognition_moment: "orang sering menganggap kamu keras kepala. padahal yang sebenarnya terjadi adalah kamu jarang berubah arah hanya karena ada tekanan.",
+    identity_hook: "Pendobrak Jalan",
+    behavioral_trigger:
+      "ketika menghadapi hambatan besar, kamu justru merasa semakin tertantang untuk menembusnya.",
+    recognition_moment:
+      "orang kadang menganggapmu keras kepala, padahal kamu hanya tidak mudah menyerah pada tekanan.",
     energy: "Driven",
     motivation: "Power",
-    identity_signal: "dobrakan yang tak terhenti",
-    expression_style: "menembus rintangan",
-    decision_pattern: "fokus pada satu tujuan nyata",
-    stress_pattern: "membenturkan ide ke realitas",
-    mirror_narrative: "ketika orang lain mengeluh tentang hambatan, kamu justru mencari cara untuk menabrak batasan tersebut. kamu tidak menunggu ijin untuk menjadi solusi dan langsung bertindak saat situasi mendesak.",
-    inner_tension: "keberanianmu adalah perisai bagi banyak orang, namun terkadang ia membuatmu sulit\nuntuk meletakkan senjata dan beristirahat, seolah-olah dunia akan runtuh\njika kamu berhenti sedetik saja untuk sekadar menarik napas panjang di luar medan perang.",
-    growth_direction: "menyadari bahwa kerentanan bukanlah kelemahan akan memberimu jenis kekuatan baru\nyang lebih tenang dan jauh lebih tahan lama, membuatmu tetap perkasa\ntanpa harus terus-menerus kehabisan napas dalam pertarungan yang tak pernah usai.",
+    identity_signal: "memiliki daya dorong yang sangat kuat",
+    expression_style: "menghadapi tantangan secara langsung",
+    decision_pattern: "fokus pada tujuan utama",
+    stress_pattern: "terus memaksa diri untuk bergerak",
+    mirror_narrative:
+      "kamu adalah tipe orang yang tidak berhenti hanya karena jalan terlihat sulit. semakin besar rintangannya, semakin besar doronganmu untuk membuktikan bahwa itu bisa ditembus.",
+    inner_tension:
+      "dorongan kuat untuk terus maju kadang membuatmu sulit berhenti dan beristirahat.",
+    growth_direction:
+      "memberi ruang untuk memulihkan energi akan membuat kekuatanmu bertahan jauh lebih lama.",
     artifact_family: "force",
     theme: "fire"
   },
   {
     id: "driven-creation",
     name: "Driven Creation",
-    identity_hook: "The Relentless Builder",
-    behavioral_trigger: "kamu lebih suka langsung mencoba dan gagal daripada duduk manis merencanakan kesempurnaan.",
-    recognition_moment: "orang melihat kamu sebagai sosok yang tidak bisa diam. padahal kamu sebenarnya hanya sangat menikmati proses membongkar dan memasang sesuatu.",
+    identity_hook: "Builder Tanpa Henti",
+    behavioral_trigger:
+      "kamu lebih suka langsung mencoba sesuatu daripada terlalu lama merencanakannya.",
+    recognition_moment:
+      "orang kadang mengira kamu terburu-buru, padahal kamu belajar paling cepat melalui eksperimen langsung.",
     energy: "Driven",
     motivation: "Creation",
-    identity_signal: "inovator yang lincah",
-    expression_style: "eksperimentasi tanpa henti",
-    decision_pattern: "iterasi cepat berbasis aksi",
-    stress_pattern: "membongkar kegagalan menjadi pelajaran",
-    mirror_narrative: "bagimu, ide tidak berarti apa-apa selama masih dalam bentuk tulisan—kamu ingin langsung membangun prototipenya. kamu lebih suka mencoba dan gagal puluhan kali daripada menunggu rencana yang tak kunjung jalan.",
-    inner_tension: "doronganmu untuk terus bergerak sering kali membuatmu merasa sangat bersalah\njika kamu hanya duduk diam, seolah-olah setiap menit yang tidak diisi dengan 'progres'\nadalah waktu yang berkhianat pada potensi besar yang kamu pikul.",
-    growth_direction: "belajar bahwa 'diam' juga merupakan salah satu tahapan penting dalam proses penciptaan\nakan membantumu menghasilkan karya yang lebih berjiwa dan bernapas,\nbukan sekadar tumpukan hasil kerja yang kering akan makna emosional.",
+    identity_signal: "membangun sesuatu melalui percobaan berulang",
+    expression_style: "bereksperimen dan memperbaiki secara cepat",
+    decision_pattern: "iterasi melalui aksi",
+    stress_pattern: "merasa bersalah ketika tidak produktif",
+    mirror_narrative:
+      "bagimu ide belum benar-benar hidup sampai kamu mencobanya. kamu lebih suka membuat prototipe dan belajar dari kegagalan daripada menunggu rencana sempurna.",
+    inner_tension:
+      "dorongan untuk terus bergerak kadang membuatmu merasa tidak boleh berhenti.",
+    growth_direction:
+      "menyadari bahwa jeda juga bagian dari proses kreatif akan membuat karyamu lebih matang.",
     artifact_family: "craft",
     theme: "fire"
   },
   {
     id: "driven-adaptation",
     name: "Driven Adaptation",
-    identity_hook: "The Tactical Voyager",
-    behavioral_trigger: "kamu sangat tenang saat rencana mendadak berantakan dan otakmu otomatis menyusun skenario baru.",
-    recognition_moment: "orang mungkin merasa pusing mengikuti manuvermu. padahal kamu hanya sedang mencari jalur paling efektif di tengah situasi yang berubah.",
+    identity_hook: "Navigator Cepat",
+    behavioral_trigger:
+      "ketika rencana berubah tiba-tiba, kamu biasanya langsung mencari jalur alternatif tanpa panik.",
+    recognition_moment:
+      "orang kadang kesulitan mengikuti perubahan strategimu, padahal kamu hanya mencari jalan paling efektif.",
     energy: "Driven",
     motivation: "Adaptation",
-    identity_signal: "navigasi taktis",
-    expression_style: "mengubah arah secepat arus",
-    decision_pattern: "berbasis peluang momen",
-    stress_pattern: "kelincahan di tengah kekacauan",
-    mirror_narrative: "ketika rencana mendadak berantakan, kamu adalah orang paling tenang karena otakmu otomatis menyusun skenario alternatif. kamu sangat menikmati tantangan yang datang tanpa persiapan untuk mengetes kecepatan reaksimu.",
-    inner_tension: "kelincahanmu adalah penyelamat, namun terkadang ia membuat orang di sekitarmu\nmerasa pusing dan tidak stabil, karena mereka belum sempat merosotkan jangkar\nnamun kamu sudah mengajak mereka berlayar kembali menuju tantangan baru.",
-    growth_direction: "belajar memberikan jeda bagi orang lain untuk menyesuaikan ritme akan membuat\nperjalananmu jauh lebih menyenangkan karena kamu tidak lagi melaju sendirian,\nmelainkan membawa serta sebuah armada yang solid di belakangmu.",
+    identity_signal: "cepat menyesuaikan strategi",
+    expression_style: "mengubah arah dengan cepat",
+    decision_pattern: "memanfaatkan peluang situasional",
+    stress_pattern: "bergerak terlalu cepat bagi orang lain",
+    mirror_narrative:
+      "kamu menikmati situasi yang dinamis karena itu memberi ruang untuk berpikir cepat. perubahan mendadak sering justru membuatmu lebih fokus.",
+    inner_tension:
+      "kecepatanmu bergerak kadang membuat orang lain merasa tertinggal.",
+    growth_direction:
+      "memberi ruang bagi tim untuk menyesuaikan ritme akan membuat perjalananmu lebih stabil.",
     artifact_family: "flow",
     theme: "fire"
   },
   {
     id: "driven-insight",
     name: "Driven Insight",
-    identity_hook: "The System Shifter",
-    behavioral_trigger: "kamu sering bertanya 'kenapa' berkali-kali sampai menemukan akar inefisiensi dalam sebuah sistem.",
-    recognition_moment: "orang sering dituduh terlalu kritis atau tukang protes. padahal kamu hanya tidak tahan melihat sistem berjalan di atas kesalahan yang disengaja.",
+    identity_hook: "Pembongkar Sistem",
+    behavioral_trigger:
+      "kamu sering mempertanyakan cara kerja sebuah sistem sampai menemukan bagian yang sebenarnya tidak efisien.",
+    recognition_moment:
+      "orang kadang menganggapmu terlalu kritis, padahal kamu hanya ingin sesuatu berjalan lebih benar.",
     energy: "Driven",
     motivation: "Insight",
-    identity_signal: "bedah kebenaran",
-    expression_style: "menganalisis struktur",
-    decision_pattern: "berdasarkan bukti nyata",
-    stress_pattern: "membongkar asumsi",
-    mirror_narrative: "ketika orang lain mengerjakan sesuatu hanya karena sudah biasa, kamu akan membongkar kembali struktur tersebut jika menemukan celah logika. lingkunganmu mungkin terganggu, namun mereka mengakui tanpa dobrakanmu mereka akan terus berputar di kesalahan yang sama.",
-    inner_tension: "ketajamanmu dalam membedah masalah adalah aset yang luar biasa, namun terkadang\nia membuatmu terlihat dingin atau terlalu kritis bagi mereka yang sebenarnya\nhanya ingin didengar perasaannya, bukan dibedah logikanya dengan pisau bedah tajam.",
-    growth_direction: "belajar menyandingkan ketajaman logika dengan kelembutan bahasa akan membuat\npesanmu lebih mudah diterima oleh hati yang sedang terluka, tanpa harus\nkehilangan sedikit pun integritas data yang kamu temukan.",
+    identity_signal: "membongkar asumsi yang salah",
+    expression_style: "menganalisis dan memperbaiki sistem",
+    decision_pattern: "berdasarkan bukti dan logika",
+    stress_pattern: "terlalu keras pada ketidakefisienan",
+    mirror_narrative:
+      "ketika sesuatu dilakukan hanya karena 'sudah biasa', kamu biasanya menjadi orang yang mempertanyakan ulang. kamu melihat celah yang orang lain tidak perhatikan.",
+    inner_tension:
+      "ketajaman analisismu kadang membuat orang merasa diserang, meskipun tujuanmu sebenarnya memperbaiki sistem.",
+    growth_direction:
+      "menggabungkan ketajaman logika dengan komunikasi yang lebih empatik akan membuat perubahan yang kamu dorong lebih mudah diterima.",
     artifact_family: "signal",
     theme: "fire"
   },
@@ -300,90 +375,115 @@ export const archetypes: Archetype[] = [
   {
     id: "adaptive-harmony",
     name: "Adaptive Harmony",
-    identity_hook: "The Flexible Jumper",
-    behavioral_trigger: "kamu sering mengalah dalam perdebatan kecil hanya untuk menjaga agar project tetap berjalan lancar.",
-    recognition_moment: "orang mengira kamu melakukannya dengan sangat mudah tanpa usaha. padahal kamu menghabiskan banyak energi untuk menyatukan pendapat banyak orang.",
+    identity_hook: "Penjembatan Suasana",
+    behavioral_trigger:
+      "ketika dua orang mulai berbeda pendapat, kamu sering mencoba mencari titik tengah agar percakapan tetap berjalan.",
+    recognition_moment:
+      "orang kadang mengira kamu terlalu mudah mengalah, padahal kamu hanya ingin situasi tetap berjalan tanpa konflik yang tidak perlu.",
     energy: "Adaptive",
     motivation: "Harmony",
-    identity_signal: "penengah yang luwes",
-    expression_style: "menjembatani perbedaan",
-    decision_pattern: "berdasarkan keseimbangan sistem",
-    stress_pattern: "menghindari konfrontasi tajam",
-    mirror_narrative: "kamu adalah jembatan yang menghubungkan orang-orang yang berseberangan pendapat. kamu mendengarkan kedua belah pihak dan menemukan titik temu yang paling masuk akal bagi semua orang.",
-    inner_tension: "kemampuanmu untuk menyesuaikan diri adalah bentuk diplomasi yang tinggi,\nnamun terkadang ia membuatmu merasa sangat lelah karena kamu selalu harus menjadi 'abu-abu'\ndi tengah dunia yang menuntutmu menjadi hitam atau putih secara mutlak.",
-    growth_direction: "belajar untuk sesekali berdiri di satu sisi yang benar-benar kamu yakini—meskipun itu\nmenciptakan gelombang ketidaksukaan—akan membantumu merasakan kembali keberadaan\ntulang punggung jati dirimu yang sebenarnya.",
+    identity_signal: "mampu menjembatani sudut pandang berbeda",
+    expression_style: "menyelaraskan perbedaan dalam kelompok",
+    decision_pattern: "mencari keseimbangan antara banyak kepentingan",
+    stress_pattern: "menghindari konfrontasi terlalu lama",
+    mirror_narrative:
+      "kamu sering menjadi orang yang membuat dua pihak yang berbeda tetap bisa berbicara dengan tenang. banyak konflik kecil selesai karena kamu mampu melihat sudut pandang keduanya.",
+    inner_tension:
+      "karena terlalu sering menjadi penyeimbang, kamu kadang merasa sulit menunjukkan pendapat pribadimu sendiri.",
+    growth_direction:
+      "belajar berdiri pada keyakinanmu sendiri akan membuat kemampuan mediasi yang kamu miliki menjadi jauh lebih kuat.",
     artifact_family: "balance",
     theme: "air"
   },
   {
     id: "adaptive-power",
     name: "Adaptive Power",
-    identity_hook: "The Invisible Strategist",
-    behavioral_trigger: "kamu sering menggunakan koneksi orang lain untuk menyelesaikan masalahmu tanpa harus tampil di depan.",
-    recognition_moment: "orang sering tidak menyadari peran besarmu. padahal kamu sedang menggerakkan sesuatu dari balik layar agar dampak yang dihasilkan lebih luas.",
+    identity_hook: "Strategi di Balik Layar",
+    behavioral_trigger:
+      "kamu sering menyelesaikan banyak hal melalui jaringan dan hubungan tanpa harus tampil di depan.",
+    recognition_moment:
+      "orang kadang tidak menyadari seberapa besar peranmu dalam sebuah hasil.",
     energy: "Adaptive",
     motivation: "Power",
-    identity_signal: "pengaruh yang mengalir",
-    expression_style: "menggerakkan dari balik layar",
-    decision_pattern: "strategi berbasis jaringan",
-    stress_pattern: "pergeseran taktis",
-    mirror_narrative: "kamu jarang menggunakan paksaan untuk mendapatkan hasil. sebaliknya, kamu membangun hubungan yang membuat tujuanmu tercapai dengan sendirinya. orang merasa ide itu milik mereka, padahal kamulah yang menanamkan benihnya.",
-    inner_tension: "kekuatanmu yang halus adalah bentuk kecerdasan sosial yang luar biasa,\nnamun terkadang ia membuatmu merasa terasing karena tidak ada yang benar-benar tahu\nseberapa banyak beban yang sudah kamu tanggung sendirian demi menjaga semua ini tetap tegak.",
-    growth_direction: "menampakkan dirimu sesekali sebagai pemimpin yang nyata akan memberimu pengakuan\nyang mungkin selama ini diam-diam kamu harapkan namun kamu sangkal demi keamanan strategi,\nmemberimu rasa memiliki yang lebih kuat pada keberhasilan tersebut.",
+    identity_signal: "mempengaruhi situasi melalui relasi",
+    expression_style: "menggerakkan sesuatu dari balik layar",
+    decision_pattern: "menggunakan jaringan dan strategi sosial",
+    stress_pattern: "merasa kurang terlihat atau dihargai",
+    mirror_narrative:
+      "kamu jarang perlu memaksakan sesuatu secara langsung. kamu memahami bagaimana hubungan antar orang bekerja dan menggunakan itu untuk membuat sesuatu berjalan.",
+    inner_tension:
+      "karena sering bekerja di balik layar, kamu kadang merasa kontribusimu tidak terlihat.",
+    growth_direction:
+      "sesekali menunjukkan peranmu secara terbuka akan membuat orang lebih memahami nilai dari strategimu.",
     artifact_family: "force",
     theme: "air"
   },
   {
     id: "adaptive-creation",
     name: "Adaptive Creation",
-    identity_hook: "The Idea Weaver",
-    behavioral_trigger: "kamu sering mengambil ide dari satu tempat dan mengaplikasikannya ke tempat lain yang sama sekali berbeda.",
-    recognition_moment: "kamu merasa tidak punya ide orisinal. padahal kemampuanmu merangkai ide orang lain menjadi solusi segar adalah bakat yang jauh lebih sulit.",
+    identity_hook: "Perangkai Ide",
+    behavioral_trigger:
+      "kamu sering mengambil ide dari berbagai tempat lalu menggabungkannya menjadi sesuatu yang baru.",
+    recognition_moment:
+      "kamu kadang merasa idemu tidak benar-benar orisinal, padahal kemampuanmu merangkai ide justru yang membuatnya unik.",
     energy: "Adaptive",
     motivation: "Creation",
-    identity_signal: "penyusun simfoni ide",
-    expression_style: "mengolah ulang konsep",
-    decision_pattern: "kombinasi kreatif",
-    stress_pattern: "kehilangan fokus karena opsi",
-    mirror_narrative: "kamu melihat keterkaitan antara dua hal yang dianggap orang lain tidak berhubungan. kamu mengambil elemen dari berbagai tempat dan menyusunnya menjadi solusi praktis yang membuat rekanmu terkejut.",
-    inner_tension: "kemampuanmu untuk melihat kemungkinan di mana-mana adalah berkah besar,\nnamun terkadang ia membuatmu sulit untuk benar-benar menyelesaikan satu hal\nbarena kamu selalu melihat ada tikungan lain yang mungkin lebih menarik untuk dijelajahi.",
-    growth_direction: "menetapkan satu titik batas di mana sebuah karya dianggap 'selesai' akan memberimu\nruang untuk benar-benar menikmati buah dari apa yang sudah kamu susun,\ndan membiarkan dunia mulai merasakan dampak dari kreasimu.",
+    identity_signal: "menghubungkan ide dari berbagai sumber",
+    expression_style: "mengolah ulang konsep menjadi solusi baru",
+    decision_pattern: "kombinasi kreatif dari berbagai inspirasi",
+    stress_pattern: "terlalu banyak opsi membuat fokus pecah",
+    mirror_narrative:
+      "kamu sering melihat hubungan antara hal-hal yang tidak terpikirkan orang lain. ide dari berbagai tempat bisa kamu gabungkan menjadi sesuatu yang terasa segar.",
+    inner_tension:
+      "karena selalu melihat kemungkinan baru, kamu kadang kesulitan memutuskan kapan sebuah ide benar-benar selesai.",
+    growth_direction:
+      "menentukan titik selesai pada sebuah karya akan membuat kreativitasmu menghasilkan dampak yang lebih nyata.",
     artifact_family: "craft",
     theme: "air"
   },
   {
     id: "adaptive-adaptation",
     name: "Adaptive Adaptation",
-    identity_hook: "The Social Chameleon",
-    behavioral_trigger: "kamu bisa mengikuti tren terbaru dengan sangat cepat tanpa terlihat seperti orang asing.",
-    recognition_moment: "kamu terkadang merasa asing dengan dirimu sendiri. padahal kemampuanmu menyesuaikan diri adalah kunci agar situasi di sekitarmu tetap stabil.",
+    identity_hook: "Kameleon Sosial",
+    behavioral_trigger:
+      "kamu biasanya bisa menyesuaikan gaya bicara dan cara berinteraksi dengan cepat ketika berada di lingkungan baru.",
+    recognition_moment:
+      "orang sering merasa kamu mudah nyambung dengan siapa saja.",
     energy: "Adaptive",
     motivation: "Adaptation",
-    identity_signal: "kelincahan yang tak terduga",
-    expression_style: "menyesuaikan langkah",
-    decision_pattern: "respons terhadap tren",
-    stress_pattern: "ketidakpastian identitas",
-    mirror_narrative: "kamu sangat lincah berpindah lingkungan dan segera merasa 'satu frekuensi' dengan siapapun. orang melihatmu fleksibel, namun hanya kamu yang tahu energi yang dihabiskan untuk terus menjaga ritme sosial tersebut.",
-    inner_tension: "adaptabilitasmu luar biasa, namun terkadang ia meninggalkan rasa hampa di malam hari,\nsaat kamu bertanya-tanya: jika aku bisa menjadi siapa saja bagi siapa pun,\nlalu siapa sebenarnya sosok yang menatap balik dari balik cermin saat aku sedang sendirian?",
-    growth_direction: "menemukan satu nilai inti yang tidak akan pernah berubah bagaimanapun situasi menekan\nadalah jangkar yang akan menjagamu agar tidak hilang ditelan samudera identitas,\nmemastikan kamu tetap memiliki rumah di dalam dirimu sendiri.",
+    identity_signal: "fleksibel dalam berbagai lingkungan sosial",
+    expression_style: "menyesuaikan diri dengan cepat",
+    decision_pattern: "respons terhadap perubahan situasi",
+    stress_pattern: "kebingungan tentang identitas diri",
+    mirror_narrative:
+      "kamu bisa masuk ke berbagai kelompok sosial tanpa terlihat canggung. kemampuan membaca situasi membuatmu cepat menemukan cara berinteraksi yang tepat.",
+    inner_tension:
+      "karena terlalu mudah beradaptasi, kamu kadang bertanya-tanya mana bagian dari dirimu yang benar-benar asli.",
+    growth_direction:
+      "memiliki satu nilai inti yang tidak berubah akan memberimu rasa stabil di tengah berbagai lingkungan.",
     artifact_family: "flow",
     theme: "air"
   },
   {
     id: "adaptive-insight",
     name: "Adaptive Insight",
-    identity_hook: "The Pattern Finder",
-    behavioral_trigger: "kamu bisa memprediksi masalah yang akan muncul hanya dengan melihat pola komunikasi dalam sebuah tim.",
-    recognition_moment: "wawasanmu sering dianggap sebagai firasat. padahal itu adalah hasil dari analisismu yang tajam terhadap dinamika sistem di sekitarmu.",
+    identity_hook: "Pembaca Pola",
+    behavioral_trigger:
+      "kamu sering bisa memprediksi masalah dalam sebuah tim hanya dengan melihat pola komunikasi mereka.",
+    recognition_moment:
+      "orang kadang menyebutnya firasat, padahal kamu hanya sangat peka membaca dinamika sistem.",
     energy: "Adaptive",
     motivation: "Insight",
-    identity_signal: "pemerhati dinamika sistem",
-    expression_style: "membaca tren sosial",
-    decision_pattern: "analisis hubungan",
-    stress_pattern: "kegalauan melihat banyak sisi",
-    mirror_narrative: "kamu adalah pengamat tren dan perilaku yang teliti. kamu tidak melihat kejadian sebagai peristiwa tunggal, melainkan bagian dari gelombang besar yang sedang bergerak menuju masa depan.",
-    inner_tension: "kecerdasan sistemikmu membuatmu mampu memprediksi arah angin dengan akurat,\nnamun terkadang ia membuatmu terlihat ragu bagi mereka yang hanya ingin kepastian cepat,\nkarena kamu terlalu tahu bahwa dunia ini jauh lebih rumit daripada kesimpulan sederhana.",
-    growth_direction: "menyederhanakan wawasanmu menjadi satu tindakan praktis yang bisa dipahami orang awam\nakan membantu ide-idemu benar-benar mengubah realitas saat ini,\nbukan sekadar menjadi prediksi yang terkubur dalam buku catatan.",
+    identity_signal: "melihat pola dalam dinamika kelompok",
+    expression_style: "menganalisis hubungan antar peristiwa",
+    decision_pattern: "berdasarkan pola sistemik",
+    stress_pattern: "melihat terlalu banyak kemungkinan",
+    mirror_narrative:
+      "kamu tidak melihat kejadian sebagai peristiwa tunggal. bagimu semuanya adalah bagian dari pola yang lebih besar.",
+    inner_tension:
+      "melihat terlalu banyak sisi dari suatu situasi kadang membuatmu sulit memberi jawaban yang sederhana.",
+    growth_direction:
+      "menyederhanakan wawasanmu menjadi langkah konkret akan membuat ide-idemu lebih mudah diterapkan.",
     artifact_family: "signal",
     theme: "air"
   },
@@ -392,90 +492,115 @@ export const archetypes: Archetype[] = [
   {
     id: "expansive-harmony",
     name: "Expansive Harmony",
-    identity_hook: "The Universal Guardian",
-    behavioral_trigger: "kamu sering memberikan solusi yang menguntungkan semua orang, meskipun itu memakan waktu lebih lama.",
-    recognition_moment: "orang merasa aman karena ada kamu. padahal kamu sering merasa lelah menanggung ekspektasi banyak orang yang mengandalkan perlindunganmu.",
+    identity_hook: "Pengayom Perspektif",
+    behavioral_trigger:
+      "ketika banyak orang berbeda pendapat, kamu biasanya mencoba melihat gambaran yang lebih besar agar semua bisa tetap berjalan bersama.",
+    recognition_moment:
+      "orang sering merasa aman ketika kamu memimpin diskusi karena kamu mempertimbangkan semua sudut pandang.",
     energy: "Expansive",
     motivation: "Harmony",
-    identity_signal: "pengayom perspektif luas",
-    expression_style: "mengajak pertumbuhan bersama",
-    decision_pattern: "berdasarkan visi jangka panjang",
-    stress_pattern: "beban tanggung jawab besar",
-    mirror_narrative: "kamu memiliki pandangan yang sangat luas dan inklusif. ketika memimpin, kamu memastikan tidak ada satu orang pun yang tertinggal. orang melihatmu sebagai sosok pengayom yang memberikan visi jangka panjang yang menenangkan.",
-    inner_tension: "kapasitasmu untuk menampung banyak perspektif adalah kekuatan yang luar biasa,\nnamun terkadang ia membuatmu merasa lelah karena kamu selalu harus menjadi 'langit'\nyang menaungi segalanya, sementara kamu sendiri rindu untuk sesekali menjadi 'hujan'\nyang jatuh bebas tanpa harus memikirkan tanggung jawab pada seluruh bumi.",
-    growth_direction: "menemukan langkah-langkah kecil yang konkret akan membantumu tidak hanya sekadar bermimpi,\ntapi benar-benar membangun tangga menuju visi yang selama ini kamu peluk,\nmemastikan impianmu tidak hanya menguap di udara tinggi.",
+    identity_signal: "melihat kebutuhan banyak orang sekaligus",
+    expression_style: "mengajak orang berkembang bersama",
+    decision_pattern: "berdasarkan dampak jangka panjang",
+    stress_pattern: "terlalu banyak memikul tanggung jawab",
+    mirror_narrative:
+      "kamu memiliki cara melihat situasi dari perspektif yang lebih luas. ketika orang lain terjebak pada kepentingan masing-masing, kamu mencoba menemukan solusi yang tetap menguntungkan banyak pihak.",
+    inner_tension:
+      "karena sering menjadi tempat bergantung banyak orang, kamu kadang merasa kelelahan memikul ekspektasi yang terlalu besar.",
+    growth_direction:
+      "belajar membagi tanggung jawab dengan orang lain akan membuat visimu tetap berjalan tanpa harus kamu tanggung sendirian.",
     artifact_family: "balance",
     theme: "air"
   },
   {
     id: "expansive-power",
     name: "Expansive Power",
-    identity_hook: "The Visionary Leader",
-    behavioral_trigger: "kamu sering ditunjuk memimpin project besar meskipun kamu merasa belum benar-benar siap.",
-    recognition_moment: "orang merasa terintimidasi oleh ambisimu. padahal kamu hanya ingin memberikan dampak yang lebih luas bagi lebih banyak orang daripada sekadar kesuksesan pribadi.",
+    identity_hook: "Pemimpin Visioner",
+    behavioral_trigger:
+      "kamu sering melihat potensi besar dalam sebuah ide dan langsung memikirkan bagaimana memperbesarnya.",
+    recognition_moment:
+      "orang kadang merasa terintimidasi oleh ambisimu, padahal kamu hanya ingin menciptakan dampak yang lebih luas.",
     energy: "Expansive",
     motivation: "Power",
-    identity_signal: "otoritas yang mengayomi",
-    expression_style: "memperbesar skala pengaruh",
-    decision_pattern: "berdasarkan prinsip universal",
-    stress_pattern: "ketidakpuasan pada stagnasi",
-    mirror_narrative: "kamu jarang puas dengan hasil yang kecil dan selalu ingin memperbesar skala pengaruhmu. kepemimpinanmu adalah tentang pertumbuhan. orang-orang mengikutimu karena mereka percaya pada visi besar yang kamu tawarkan.",
-    inner_tension: "ambisimu untuk berekspansi adalah energi yang luar biasa kuat,\nnamun terkadang ia membuatmu sulit menikmati momen berharga di saat ini,\nkarena matamu selalu tertuju pada ufuk berikutnya yang belum sempat terjangkau oleh jemarimu.",
-    growth_direction: "belajar untuk mengenali momen di mana 'cukup' adalah sebuah puncak keberhasilan sejati\nakan memberimu ketenangan batin yang tidak bisa diberikan oleh kemenangan baru mana pun,\nmembiarkanmu beristirahat di tenda kemenangan sebelum kembali mendaki esok hari.",
+    identity_signal: "mendorong pertumbuhan skala besar",
+    expression_style: "membawa orang menuju visi yang lebih besar",
+    decision_pattern: "berdasarkan visi masa depan",
+    stress_pattern: "tidak sabar pada perkembangan kecil",
+    mirror_narrative:
+      "kamu jarang puas dengan pencapaian kecil. ketika melihat peluang, kamu langsung membayangkan bagaimana hal itu bisa berkembang menjadi sesuatu yang jauh lebih besar.",
+    inner_tension:
+      "fokusmu pada masa depan kadang membuatmu sulit menikmati apa yang sudah berhasil dicapai hari ini.",
+    growth_direction:
+      "belajar merayakan pencapaian kecil akan memberimu energi untuk terus melangkah menuju visi yang lebih besar.",
     artifact_family: "force",
     theme: "air"
   },
   {
     id: "expansive-creation",
     name: "Expansive Creation",
-    identity_hook: "The World Architect",
-    behavioral_trigger: "kamu sering membuat rencana yang sangat ambisius sampai orang lain ragu itu bisa diwujudkan.",
-    recognition_moment: "kamu sering merasa frustrasi pada detail teknis. padahal itu karena imajinasimu sudah terbang jauh melampaui apa yang sanggup dicapai alat saat ini.",
+    identity_hook: "Arsitek Dunia Baru",
+    behavioral_trigger:
+      "kamu sering memikirkan proyek besar yang terasa terlalu ambisius bagi orang lain.",
+    recognition_moment:
+      "orang kadang merasa idemu terlalu besar atau tidak realistis.",
     energy: "Expansive",
     motivation: "Creation",
-    identity_signal: "arsitek sistem besar",
-    expression_style: "membangun visi baru",
-    decision_pattern: "perencanaan konseptual",
-    stress_pattern: "frustrasi pada batasan teknis",
-    mirror_narrative: "kamu adalah arsitek sistem yang visioner. kamu tidak sekadar membangun benda; kamu membangun konsep masa depan. karya-karyamu sering dianggap ambisius, namun bagi mereka yang percaya, kamu adalah pembuka jalan baru.",
-    inner_tension: "visi kreatifmu yang raksasa adalah anugerah yang langka,\nnamun terkadang ia membuatmu merasa sangat terputus dari realitas praktis sehari-hari,\nmembuatmu sulit menemukan rekan yang cukup 'gila' untuk membantumu mewujudkan apa yang ada di kepalamu.",
-    growth_direction: "belajar untuk merayakan penyelesaian tahap-tahap kecil dengan gembira\nakan memberimu momentum psikologis yang diperlukan untuk tidak menyerah di tengah jalan\nsebelum bangunan raksasamu benar-benar berdiri dengan kokoh di atas tanah.",
+    identity_signal: "membayangkan sistem dan konsep baru",
+    expression_style: "membangun visi masa depan",
+    decision_pattern: "perencanaan konseptual jangka panjang",
+    stress_pattern: "frustrasi pada keterbatasan teknis",
+    mirror_narrative:
+      "kamu tidak hanya memikirkan satu produk atau ide kecil. kamu memikirkan bagaimana sebuah sistem bisa berubah dan membuka kemungkinan baru bagi banyak orang.",
+    inner_tension:
+      "visi besarmu kadang membuatmu merasa sendirian karena tidak semua orang mampu melihat sejauh yang kamu bayangkan.",
+    growth_direction:
+      "memecah visi besar menjadi langkah kecil akan membuat orang lain lebih mudah ikut berjalan bersamamu.",
     artifact_family: "craft",
     theme: "air"
   },
   {
     id: "expansive-adaptation",
     name: "Expansive Adaptation",
-    identity_hook: "The Limitless Voyager",
-    behavioral_trigger: "kamu sering meninggalkan zona nyaman hanya untuk mengejar rasa penasaran pada hal baru.",
-    recognition_moment: "orang mengira kamu tidak bisa fokus. padahal kamu hanya tidak ingin melewatkan satu pun peluang menarik yang ditawarkan dunia kepadamu.",
+    identity_hook: "Penjelajah Peluang",
+    behavioral_trigger:
+      "kamu sering tertarik mencoba hal baru bahkan ketika itu berarti meninggalkan zona nyaman.",
+    recognition_moment:
+      "orang kadang mengira kamu tidak bisa fokus, padahal kamu hanya ingin mengeksplorasi banyak kemungkinan.",
     energy: "Expansive",
     motivation: "Adaptation",
-    identity_signal: "penjelajah kemungkinan tak terbatas",
-    expression_style: "membuka peluang baru",
-    decision_pattern: "eksplorasi tanpa rencana kaku",
-    stress_pattern: "kebosanan pada rutinitas",
-    mirror_narrative: "kamu adalah penjelajah sejati yang menangkap peluang dengan cepat. kamu tidak ragu meninggalkan kenyamanan demi petualangan yang menjanjikan pertumbuhan lebih besar bagi pengalaman hidupmu.",
-    inner_tension: "kehausanmu akan pengalaman baru adalah motor penggerak yang luar biasa,\nnamun terkadang ia membuatmu terus berlari menjauh dari hal-hal yang sebenarnya\nmenuntut komitmen dalam waktu lama dan ketekunan jangka panjang yang membosankan.",
-    growth_direction: "memilih satu jalur utama dan mengikutinya sedikit lebih lama—meskipun kebosanan\nmulai datang menggoda—akan memberimu kedalaman pengalaman yang tidak bisa\ndidapatkan jika hanya terus-menerus menyentuh permukaan yang luas.",
+    identity_signal: "terbuka pada berbagai peluang hidup",
+    expression_style: "menjelajahi pengalaman baru",
+    decision_pattern: "eksplorasi kemungkinan",
+    stress_pattern: "cepat merasa bosan pada rutinitas",
+    mirror_narrative:
+      "kamu melihat dunia sebagai tempat penuh kemungkinan. pengalaman baru selalu terasa menarik karena setiap perjalanan memberimu perspektif yang berbeda.",
+    inner_tension:
+      "keinginan untuk terus menjelajah kadang membuatmu sulit bertahan cukup lama pada satu jalur.",
+    growth_direction:
+      "memberi waktu lebih lama pada satu perjalanan akan memberimu kedalaman pengalaman yang tidak bisa didapatkan dari sekadar mencoba banyak hal.",
     artifact_family: "flow",
     theme: "air"
   },
   {
     id: "expansive-insight",
     name: "Expansive Insight",
-    identity_hook: "The Grand Theorist",
-    behavioral_trigger: "kamu sering menjelaskan sebuah masalah dengan mengaitkannya pada prinsip-prinsip hidup yang mendalam.",
-    recognition_moment: "orang sering menganggapmu terlalu teoritis. padahal kamu sedang berusaha menemukan hukum universal yang bisa memudahkan hidup banyak orang.",
+    identity_hook: "Perumus Makna",
+    behavioral_trigger:
+      "kamu sering mencoba menghubungkan sebuah kejadian dengan prinsip hidup yang lebih besar.",
+    recognition_moment:
+      "orang kadang menganggapmu terlalu teoritis atau filosofis.",
     energy: "Expansive",
     motivation: "Insight",
-    identity_signal: "pencari esensi universal",
-    expression_style: "mengembangkan kerangka pikir",
-    decision_pattern: "analisis filosofis",
-    stress_pattern: "kehilangan pijakan pada detail",
-    mirror_narrative: "kamu mencari makna di balik setiap kejadian. wawasanmu sering bersifat mendasar dan lintas bidang, membuat orang lain yang mendengarmu merasa tersadarkan akan esensi hidup yang selama ini mereka abaikan.",
-    inner_tension: "kecenderunganmu untuk berpikir secara makroskopis adalah berkah yang luhur,\nnamun terkadang ia membuatmu kehilangan sambungan dengan detail-detail praktis yang mendesak,\nmembuatmu terlihat seperti orang yang hidup di awang-awang bagi mereka yang sedang kesulitan di bumi.",
-    growth_direction: "belajar untuk membumikan konsep filosofismu dalam satu tindakan sederhana hari ini\nakan membantu orang lain menyadari bahwa visimu bukan sekadar khayalan,\nmelainkan panduan nyata untuk hidup yang lebih bermakna.",
+    identity_signal: "mencari pola dan makna universal",
+    expression_style: "membangun kerangka berpikir besar",
+    decision_pattern: "analisis konseptual",
+    stress_pattern: "terlalu jauh dari detail praktis",
+    mirror_narrative:
+      "kamu sering melihat hubungan antara berbagai bidang yang tampak tidak berkaitan. bagimu setiap pengalaman adalah bagian dari pola yang lebih besar.",
+    inner_tension:
+      "berpikir dalam skala besar kadang membuatmu merasa jauh dari realitas sehari-hari.",
+    growth_direction:
+      "membumikan ide besar menjadi langkah kecil akan membuat pemikiranmu lebih berdampak di dunia nyata.",
     artifact_family: "signal",
     theme: "air"
   },
@@ -484,90 +609,115 @@ export const archetypes: Archetype[] = [
   {
     id: "harmonizing-harmony",
     name: "Harmonizing Harmony",
-    identity_hook: "The Soul Weaver",
-    behavioral_trigger: "kamu sering menahan pendapat pribadimu agar diskusi dalam grup tidak berakhir menjadi pertengkaran.",
-    recognition_moment: "kamu sering menelan kekecewaan demi kedamaian. padahal batinmu sudah menjerit butuh didengarkan dan dimengerti juga.",
+    identity_hook: "Penjaga Kedamaian",
+    behavioral_trigger:
+      "kamu sering menahan pendapatmu sendiri agar percakapan tidak berubah menjadi konflik.",
+    recognition_moment:
+      "orang sering mengira kamu baik-baik saja dengan semuanya, padahal kamu hanya tidak ingin memperkeruh keadaan.",
     energy: "Harmonizing",
     motivation: "Harmony",
-    identity_signal: "pengikat rasa kolektif",
-    expression_style: "membangun dialog yang tulus",
+    identity_signal: "menciptakan rasa aman dalam hubungan",
+    expression_style: "membangun percakapan yang hangat",
     decision_pattern: "berdasarkan kesejahteraan bersama",
-    stress_pattern: "merasakan keretakan hubungan",
-    mirror_narrative: "kamu adalah perekat emosional yang memberikan rasa nyaman instan bagi siapapun. kamu membangun dialog yang tulus dan memastikan interaksi berlandaskan pada kasih sayang dan pengertian mendalam.",
-    inner_tension: "keinginanmu untuk menjaga kedamaian sering kali membuatmu menjadi orang yang terakhir mengeluh,\nmenelan kepahitan sendiri demi memastikan senyum di wajah orang-orang yang kamu cintai tetap utuh,\nsampai kamu lupa bahwa hatimu sendiri juga butuh untuk ditenangkan.",
-    growth_direction: "belajar untuk berani menghadapi percakapan sulit—bukan untuk merusak, tapi untuk kejujuran sejati—\nakan memberimu kelegaan batin yang selama ini kamu tukar dengan ketenangan semu yang rapuh,\nmembuat hubunganmu menjadi lebih dalam dan bermakna.",
+    stress_pattern: "menyimpan perasaan sendiri terlalu lama",
+    mirror_narrative:
+      "orang sering merasa lebih tenang ketika berbicara denganmu. kamu mampu menciptakan ruang yang membuat orang lain merasa didengar tanpa dihakimi.",
+    inner_tension:
+      "karena sering menjaga kedamaian, kamu kadang menekan perasaanmu sendiri agar orang lain tetap nyaman.",
+    growth_direction:
+      "belajar menyampaikan perasaanmu secara jujur akan membuat hubunganmu lebih sehat dan tidak hanya bergantung pada pengorbananmu.",
     artifact_family: "balance",
     theme: "flow"
   },
   {
     id: "harmonizing-power",
     name: "Harmonizing Power",
-    identity_hook: "The Gentle Influence",
-    behavioral_trigger: "kamu sering berhasil membujuk orang lain tanpa menggunakan kata-kata yang keras atau perintah.",
-    recognition_moment: "orang sering menganggapmu lemah. padahal justru kelembutan itulah kekuatanmu untuk melunakkan hati yang paling keras sekalipun.",
+    identity_hook: "Pengaruh Lembut",
+    behavioral_trigger:
+      "kamu sering berhasil mempengaruhi orang lain tanpa perlu menggunakan tekanan atau perintah.",
+    recognition_moment:
+      "orang kadang menganggapmu terlalu lembut, padahal pendekatanmu justru membuat orang lebih mudah menerima perubahan.",
     energy: "Harmonizing",
     motivation: "Power",
-    identity_signal: "persuasi emosi yang tulus",
-    expression_style: "mempengaruhi lewat pengertian",
-    decision_pattern: "pertimbangan dampak interpersonal",
-    stress_pattern: "kekhawatiran melukai perasaan",
-    mirror_narrative: "kamu memimpin dengan persuasi dan pengertian. kamu memahami titik lemah emosi orang lain sehingga bisa menggerakkan mereka tanpa paksaan. orang merasa 'luluh' karena merasa benar-benar dimengerti olehmu.",
-    inner_tension: "kemampuan persuasimu adalah bakat yang sangat langka, namun terkadang ia membuatmu bimbang\nsaat harus mengambil keputusan pahit yang mungkin menyakiti satu pihak,\nmeskipun itu adalah kebenaran yang mutlak harus disampaikan demi kebaikan jangka panjang.",
-    growth_direction: "memegang teguh prinsip pribadimu di atas keinginan untuk menyenangkan semua orang\nakan membuat kepemimpinanmu memiliki integritas yang tak tergoyahkan dan dihormati,\nbahkan oleh mereka yang kepentingannya tidak bisa kamu penuhi.",
+    identity_signal: "mempengaruhi melalui empati",
+    expression_style: "menggerakkan orang lewat pengertian",
+    decision_pattern: "mempertimbangkan dampak emosional",
+    stress_pattern: "takut melukai perasaan orang lain",
+    mirror_narrative:
+      "kamu jarang memimpin dengan suara keras. sebaliknya, orang sering mengikuti arahmu karena mereka merasa dipahami olehmu.",
+    inner_tension:
+      "keinginan untuk menjaga perasaan orang lain kadang membuatmu ragu mengambil keputusan yang tegas.",
+    growth_direction:
+      "memegang prinsipmu dengan jelas akan membuat pengaruhmu semakin kuat tanpa kehilangan kelembutan yang menjadi kekuatanmu.",
     artifact_family: "force",
     theme: "flow"
   },
   {
     id: "harmonizing-creation",
     name: "Harmonizing Creation",
-    identity_hook: "The Collaborative Maker",
-    behavioral_trigger: "kamu merasa karyamu jauh lebih hidup saat kamu mengerjakannya bersama teman-teman yang kamu percayai.",
-    recognition_moment: "kamu sering merasa idemu hanyalah gabungan ide orang lain. padahal kemampuanmu untuk menyatukannya menjadi karya indah adalah bakat yang langka.",
+    identity_hook: "Pembuat Kolaborasi",
+    behavioral_trigger:
+      "kamu merasa ide menjadi jauh lebih hidup ketika dikerjakan bersama orang lain.",
+    recognition_moment:
+      "kamu kadang merasa kontribusimu kecil, padahal kemampuanmu menyatukan ide banyak orang adalah kunci dari karya itu.",
     energy: "Harmonizing",
     motivation: "Creation",
-    identity_signal: "inovator yang inklusif",
-    expression_style: "mencipta dalam kolaborasi",
-    decision_pattern: "pengembangan ide bersama",
-    stress_pattern: "kehilangan jati diri dalam grup",
-    mirror_narrative: "kamu paling kreatif saat bekerja dalam tim yang harmonis. kamu mengambil percikan ide dari setiap orang dan merangkainya menjadi sebuah simfoni yang utuh. karyamu selalu terasa manusiawi dan hangat.",
-    inner_tension: "doronganmu untuk terus berkolaborasi sering kali membuatmu terlalu mudah mengalah\ndan memberikan panggung sepenuhnya pada ide orang lain yang lebih lantang,\nhingga ide orisinalmu sendiri sering kali terkubur di bawah tumpukan kontribusi mereka.",
-    growth_direction: "memberi ruang bagi identitas kreatifmu sendiri untuk bersinar tanpa merasa bersalah\nakan memperkaya hasil akhir dari setiap kolaborasi yang kamu pimpin,\nmemberikan 'jiwa' yang kuat pada apa pun yang sedang kamu bangun bersama.",
+    identity_signal: "menghidupkan kreativitas dalam tim",
+    expression_style: "mencipta melalui kolaborasi",
+    decision_pattern: "mengembangkan ide bersama",
+    stress_pattern: "kehilangan identitas dalam kelompok",
+    mirror_narrative:
+      "kamu mampu menggabungkan berbagai ide dari orang berbeda menjadi sesuatu yang terasa utuh. hasil akhirnya sering terasa lebih manusiawi dan hangat.",
+    inner_tension:
+      "karena terlalu fokus pada kolaborasi, kamu kadang lupa memberi ruang bagi ide pribadimu sendiri.",
+    growth_direction:
+      "memberi tempat bagi suara kreatifmu sendiri akan membuat kolaborasi yang kamu bangun menjadi lebih kuat.",
     artifact_family: "craft",
     theme: "flow"
   },
   {
     id: "harmonizing-adaptation",
     name: "Harmonizing Adaptation",
-    identity_hook: "The Peacekeeper",
-    behavioral_trigger: "kamu sering menjadi orang pertama yang menyadari ketegangan di ruangan dan segera mencairkannya.",
-    recognition_moment: "kamu lelah menjadi penengah konflik. padahal mereka melihatmu sebagai orang yang paling stabil dan tidak butuh bantuan sama sekali.",
+    identity_hook: "Penjaga Ritme Sosial",
+    behavioral_trigger:
+      "kamu sering menjadi orang yang menyadari ketegangan dalam ruangan dan mencoba mencairkannya.",
+    recognition_moment:
+      "orang melihatmu sebagai sosok yang stabil, meskipun kamu sendiri sering merasa lelah menjaga semuanya tetap berjalan baik.",
     energy: "Harmonizing",
     motivation: "Adaptation",
-    identity_signal: "penjaga stabilitas rasa",
-    expression_style: "menyesuaikan ritme kelompok",
-    decision_pattern: "berdasarkan kelancaran interaksi",
-    stress_pattern: "kegelisahan pada konflik terbuka",
-    mirror_narrative: "kamu adalah penjaga kedamaian yang peka terhadap ketegangan sosial. fleksibilitasmu digunakan untuk menjamin kelancaran interaksi manusia, memastikan mesin sosial tetap berjalan tanpa gesekan yang melukai siapapun.",
-    inner_tension: "kemampuanmu menjaga suasana adalah penyelamat bagi banyak tim di sekitarmu,\nnamun terkadang ia membuatmu terjebak dalam peran 'penyenang' yang sangat melelahkan,\nmembuatmu sulit untuk mengatakan 'tidak' meskipun itu demi kebaikan batinmu sendiri.",
-    growth_direction: "belajar untuk mengungkapkan ketidaksetujuanmu dengan cara yang tetap harmonis dan dewasa\nakan membantumu membangun hubungan yang lebih jujur, dalam, dan tidak hanya\nberlandaskan pada kerelaanmu untuk selalu mengalah.",
+    identity_signal: "menjaga keseimbangan hubungan",
+    expression_style: "menyesuaikan diri demi kelancaran interaksi",
+    decision_pattern: "memastikan dinamika sosial tetap sehat",
+    stress_pattern: "kesulitan mengatakan tidak",
+    mirror_narrative:
+      "kamu sering menjadi orang yang memastikan hubungan tetap berjalan baik. ketika konflik muncul, kamu biasanya yang pertama mencoba menenangkan situasi.",
+    inner_tension:
+      "peran sebagai penyeimbang sering membuatmu merasa harus selalu tersedia bagi orang lain.",
+    growth_direction:
+      "belajar mengatakan tidak ketika diperlukan akan menjaga energimu tetap seimbang.",
     artifact_family: "flow",
     theme: "flow"
   },
   {
     id: "harmonizing-insight",
     name: "Harmonizing Insight",
-    identity_hook: "The Heart Listener",
-    behavioral_trigger: "orang asing sering mendadak curhat masalah pribadi mereka kepadamu karena merasa kamu sangat bisa dipercaya.",
-    recognition_moment: "kamu sering merasa tahu rahasia terdalam seseorang hanya dari tatapan matanya. padahal kamu memilih untuk diam menjaganya agar mereka tetap merasa aman.",
+    identity_hook: "Pendengar Hati",
+    behavioral_trigger:
+      "orang sering merasa nyaman menceritakan hal pribadi kepadamu bahkan ketika kalian belum terlalu dekat.",
+    recognition_moment:
+      "kamu sering memahami perasaan orang lain bahkan sebelum mereka menjelaskannya.",
     energy: "Harmonizing",
     motivation: "Insight",
-    identity_signal: "pemerhati kedalaman hati",
-    expression_style: "terapis alami bagi sekeliling",
-    decision_pattern: "berbasis intuisi interpersonal",
-    stress_pattern: "kelelahan empati",
-    mirror_narrative: "kamu memiliki empati yang luar biasa. kamu melihat luka di balik kemarahan dan ketakutan di balik kesombongan. orang merasa aman di depanmu karena kamu melihat mereka dengan mata penuh pengampunan.",
-    inner_tension: "intuisi emosionalmu adalah anugerah yang menyembuhkan banyak orang, namun terkadang\nia membuatmu merasa sangat kesepian, karena kamu terlalu sibuk memahami semua orang\nsementara kamu merasa tidak ada yang benar-benar punya kapasitas untuk memahamimu seserius itu.",
-    growth_direction: "mengizinkan dirimu untuk sesekali menjadi pihak yang 'dibantu' dan 'dipahami' akan menyeimbangkan aliran energi dalam hidupmu,\nmemberimu kedamaian batin yang tidak bisa didapatkan dari terus-menerus memendam perasaan sendirian.",
+    identity_signal: "membaca emosi manusia dengan tajam",
+    expression_style: "memahami luka dan kebutuhan orang lain",
+    decision_pattern: "intuisi interpersonal",
+    stress_pattern: "kelelahan karena empati",
+    mirror_narrative:
+      "kamu memiliki empati yang dalam terhadap pengalaman manusia. banyak orang merasa dimengerti ketika berbicara denganmu.",
+    inner_tension:
+      "karena sering menjadi tempat orang lain berbagi cerita, kamu kadang merasa tidak ada ruang untuk menceritakan bebanmu sendiri.",
+    growth_direction:
+      "mengizinkan dirimu untuk juga menerima dukungan dari orang lain akan menyeimbangkan empati yang kamu berikan.",
     artifact_family: "signal",
     theme: "flow"
   },
@@ -576,90 +726,115 @@ export const archetypes: Archetype[] = [
   {
     id: "grounded-harmony",
     name: "Grounded Harmony",
-    identity_hook: "The Hearth Keeper",
-    behavioral_trigger: "kamu sering merapikan barang-barang di meja hanya agar pikiranmu bisa merasa lebih tenang dan terkendali.",
-    recognition_moment: "orang mungkin menganggap kamu kaku. padahal rutinitas dan ketertiban itulah caramu memberikan rasa aman pada orang-orang tercinta.",
+    identity_hook: "Penjaga Rumah",
+    behavioral_trigger:
+      "kamu sering merapikan hal-hal kecil di sekitar hanya agar suasana terasa lebih tenang dan stabil.",
+    recognition_moment:
+      "orang kadang mengira kamu terlalu kaku dengan aturan, padahal kamu hanya ingin semua orang merasa aman.",
     energy: "Grounded",
     motivation: "Harmony",
-    identity_signal: "pijakan yang kokoh",
-    expression_style: "membangun struktur kenyamanan",
-    decision_pattern: "berdasarkan stabilitas jangka panjang",
-    stress_pattern: "kegelisahan pada kekacauan",
-    mirror_narrative: "kamu adalah tiang rumah yang kokoh bagi sekelilingmu. kebahagiaanmu adalah melihat segalanya tertata dan stabil. orang mengandalkanmu untuk hal praktis karena mereka tahu kamu tidak akan pernah meninggalkan posmu.",
-    inner_tension: "doronganmu untuk menjaga struktur dan ketertiban sering kali membuatmu sulit\nmenghadapi improvisasi yang mendadak, membuatmu merasa sangat terancam\nsaat realitas tidak berjalan sesuai dengan rencana yang sudah kamu susun dengan sangat rapi.",
-    growth_direction: "memberi ruang bagi sedikit kekacauan dan ketidakpastian akan memperkaya batinmu\ndan membuatmu menyadari bahwa stabilitas sejati tersimpan di dalam kedalaman hatimu,\nbukan pada benda-benda atau aturan di sekitarmu yang bisa saja berubah sewaktu-waktu.",
+    identity_signal: "menciptakan stabilitas dalam lingkungan",
+    expression_style: "menjaga keteraturan dan kenyamanan",
+    decision_pattern: "memprioritaskan keamanan jangka panjang",
+    stress_pattern: "gelisah ketika situasi terasa kacau",
+    mirror_narrative:
+      "banyak orang merasa lebih tenang ketika berada di sekitarmu. kamu menciptakan rasa stabil yang membuat lingkungan terasa lebih aman.",
+    inner_tension:
+      "karena terlalu menjaga keteraturan, kamu kadang merasa tidak nyaman ketika harus menghadapi perubahan mendadak.",
+    growth_direction:
+      "memberi ruang pada sedikit ketidakpastian akan membuatmu lebih fleksibel tanpa kehilangan stabilitas yang menjadi kekuatanmu.",
     artifact_family: "balance",
     theme: "ground"
   },
   {
     id: "grounded-power",
     name: "Grounded Power",
-    identity_hook: "The Solid Bedrock",
-    behavioral_trigger: "kamu sering menolak untuk ikut-ikutan tren terbaru yang menurutmu tidak masuk akal atau tidak berguna.",
-    recognition_moment: "orang mungkin menganggap kamu sulit berubah atau kolot. padahal kamu hanya sedang menjaga nilai-nilai yang sudah terbukti benar bagimu.",
+    identity_hook: "Pijakan Kokoh",
+    behavioral_trigger:
+      "kamu sering tetap berpegang pada prinsipmu meskipun orang lain sedang mengikuti tren baru.",
+    recognition_moment:
+      "orang kadang menganggapmu keras kepala, padahal kamu hanya tidak mudah terpengaruh oleh hal yang belum terbukti.",
     energy: "Grounded",
     motivation: "Power",
-    identity_signal: "tetap menggunakan cara yang sudah terbukti berhasil",
-    expression_style: "mempertahankan prinsip",
-    decision_pattern: "berdasarkan nilai yang tak tergoyahkan",
-    stress_pattern: "kekakuan pada perubahan",
-    mirror_narrative: "kekuatanmu berasal dari prinsip yang tak tergoyahkan. kamu tidak mudah tergiur oleh tren sesaat dan memberikan kepastian di tengah kekacauan sebagai kejujuran pada prinsip yang tidak bisa ditawar.",
-    inner_tension: "keteguhan sikapmu adalah pegangan bagi banyak orang yang sedang terombang-ambing,\nnamun terkadang ia juga membuatmu tertinggal jauh karena kamu terlalu sulit melepaskan\ncara-cara lama yang sebenarnya sudah tidak lagi relevan dengan tantangan baru di depanmu.",
-    growth_direction: "memberi ruang untuk beristirahat dan mempertanyakan kembali beberapa prinsip lamamu\ntidak akan membuatmu menjadi lemah, melainkan justru memperbarui kekuatanmu\nagar tetap tangguh dan relevan menghadapi zaman yang terus berganti warna.",
+    identity_signal: "memegang prinsip yang stabil",
+    expression_style: "memberikan kepastian dalam keputusan",
+    decision_pattern: "berdasarkan nilai yang sudah terbukti",
+    stress_pattern: "sulit menerima perubahan cepat",
+    mirror_narrative:
+      "kamu adalah tipe orang yang memberikan rasa kepastian di tengah perubahan. ketika banyak orang ragu, kamu tetap berdiri pada nilai yang kamu yakini benar.",
+    inner_tension:
+      "keteguhanmu kadang membuatmu sulit menyesuaikan diri dengan perubahan yang sebenarnya diperlukan.",
+    growth_direction:
+      "belajar mengevaluasi kembali prinsip lama akan membuat kekuatanmu tetap relevan dengan situasi baru.",
     artifact_family: "force",
     theme: "ground"
   },
   {
     id: "grounded-creation",
     name: "Grounded Creation",
-    identity_hook: "The Master Builder",
-    behavioral_trigger: "kamu lebih suka menghabiskan waktu berjam-jam untuk memastikan satu detail kecil sudah benar-benar sempurna.",
-    recognition_moment: "orang mungkin tidak sabar dengan caramu yang lambat. padahal kamu sedang memastikan setiap detail sempurna agar karyamu bisa bertahan sangat lama.",
+    identity_hook: "Pembangun Tekun",
+    behavioral_trigger:
+      "kamu lebih suka memastikan satu detail benar-benar selesai daripada berpindah ke banyak hal sekaligus.",
+    recognition_moment:
+      "orang kadang merasa kamu terlalu lambat, padahal kamu hanya ingin memastikan hasilnya benar-benar kuat.",
     energy: "Grounded",
     motivation: "Creation",
-    identity_signal: "pembangun yang tekun",
-    expression_style: "mewujudkan bentuk nyata",
-    decision_pattern: "proses bertahap dan metodis",
-    stress_pattern: "ketidaksabaran pada hasil instan",
-    mirror_narrative: "kamu adalah pembangun yang tekun yang menghargai proses jujur dan materi berkualitas tinggi. kamu tidak menyukai hasil instan. setiap apa yang kamu sentuh memiliki bobot dan jiwa yang kokoh.",
-    inner_tension: "ketekunanmu dalam membangun sering kali membuatmu terjebak dalam detail teknis yang rumit,\nmembuatmu lupa untuk sesekali mendongak ke atas dan melihat apakah bangunan besar\nyang sedang kamu susun masih sesuai dengan arah tujuan batin yang benar-benar kamu tuju.",
-    growth_direction: "berani memulai sebuah proyek baru meskipun bayangan hasil akhirnya belum sempurna di kepala\nakan memberimu pelajaran berharga yang tidak bisa didapatkan hanya dari perencanaan\nyang terlalu lama dan rasa takut akan kesalahan yang sebenarnya manusiawi.",
+    identity_signal: "membangun sesuatu dengan ketelitian tinggi",
+    expression_style: "bekerja secara bertahap dan konsisten",
+    decision_pattern: "proses metodis",
+    stress_pattern: "tidak sabar melihat hasil instan",
+    mirror_narrative:
+      "kamu percaya bahwa sesuatu yang kuat dibangun dari proses yang jujur. kamu tidak tertarik pada hasil instan yang tidak bertahan lama.",
+    inner_tension:
+      "fokus pada detail kadang membuatmu sulit melihat gambaran yang lebih besar dari apa yang sedang kamu bangun.",
+    growth_direction:
+      "melihat tujuan besar dari prosesmu akan membuat kerja kerasmu terasa lebih bermakna.",
     artifact_family: "craft",
     theme: "ground"
   },
   {
     id: "grounded-adaptation",
     name: "Grounded Adaptation",
-    identity_hook: "The Practical Fixer",
-    behavioral_trigger: "kamu sering merasa gemas saat melihat orang lain bekerja dengan cara yang tidak efisien atau membuang waktu.",
-    recognition_moment: "kamu sering dianggap terlalu fokus pada masalah teknis. padahal itulah caramu menunjukkan kepedulian paling realistis untuk keberhasilan tim.",
+    identity_hook: "Pemecah Masalah Praktis",
+    behavioral_trigger:
+      "kamu sering langsung memperbaiki sesuatu ketika melihat cara kerja yang tidak efisien.",
+    recognition_moment:
+      "orang kadang menganggapmu terlalu fokus pada detail teknis.",
     energy: "Grounded",
     motivation: "Adaptation",
-    identity_signal: "navigasi realis",
-    expression_style: "mengembangkan efisiensi alur",
-    decision_pattern: "berdasarkan data praktis",
-    stress_pattern: "frustrasi pada inefisiensi",
-    mirror_narrative: "kamu adalah pemecah masalah praktis yang handal. kamu tidak tertarik pada teori indah yang tidak bisa diterapkan. kamu sangat cepat menemukan inefisiensi dan memperbaikinya agar target nyata bisa tercapai.",
-    inner_tension: "kemampuanmu untuk mengoptimasi sistem sering kali membuatmu terlihat dingin\natau terlalu fokus pada hasil akhir, hingga orang-orang di sekitarmu merasa bahwa\nperasaan lelah mereka kurang dihargai dibandingkan dengan angka pencapaian.",
-    growth_direction: "belajar melihat gambaran besar di luar sekadar efisiensi mekanis akan membantumu\nmemahami bahwa terkadang 'kekacauan' yang manusiawi adalah tempat lahirnya\ninovasi yang paling cemerlang dan kebersamaan yang paling tulus.",
+    identity_signal: "menemukan solusi praktis dengan cepat",
+    expression_style: "mengoptimalkan cara kerja sistem",
+    decision_pattern: "berdasarkan fakta dan hasil nyata",
+    stress_pattern: "frustrasi pada proses yang tidak efisien",
+    mirror_narrative:
+      "ketika orang lain masih membicarakan masalah, kamu biasanya sudah mencoba memperbaikinya. kamu lebih tertarik pada solusi nyata daripada teori panjang.",
+    inner_tension:
+      "fokus pada efisiensi kadang membuat orang lain merasa kamu terlalu dingin terhadap aspek emosional.",
+    growth_direction:
+      "memahami sisi manusia dari sebuah sistem akan membuat solusi yang kamu bangun lebih lengkap.",
     artifact_family: "flow",
     theme: "ground"
   },
   {
-        id: "grounded-insight",
+    id: "grounded-insight",
     name: "Grounded Insight",
-    identity_hook: "The Reality Watcher",
-    behavioral_trigger: "kamu selalu menyiapkan rencana cadangan untuk hal terburuk yang mungkin terjadi, meskipun acara masih lama.",
-    recognition_moment: "orang sering menganggapmu terlalu pesimis. padahal kamu hanya sedang bersikap realistis agar tidak ada orang yang kecewa karena ekspektasi berlebihan.",
+    identity_hook: "Pengamat Realitas",
+    behavioral_trigger:
+      "kamu sering memikirkan skenario terburuk lebih dulu agar semuanya tetap berjalan aman.",
+    recognition_moment:
+      "orang kadang menganggapmu pesimis, padahal kamu hanya mencoba melihat realitas secara jujur.",
     energy: "Grounded",
     motivation: "Insight",
-    identity_signal: "pemerhati realitas objektif",
-    expression_style: "menganalisis batasan nyata",
-    decision_pattern: "analisis berbasis fakta keras",
-    stress_pattern: "sinisme terhadap idealisme",
-    mirror_narrative: "kamu adalah pengamat realitas yang objektif. kamu melihat dunia apa adanya tanpa filter idealisme yang buta. wawasanmu didasarkan pada fakta keras dan pengalaman, memberikan pijakan nyata bagi siapapun.",
-    inner_tension: "ketelitian berpikirmu adalah benteng terhadap penipuan diri yang berbahaya,\nnamun terkadang ia juga menjadi penjara sinisme yang membuatmu sulit untuk percaya\npada kemungkinan-kemungkinan baru yang belum memiliki bukti sejarah yang kuat.",
-    growth_direction: "mengizinkan dirimu untuk sesekali percaya pada harapan yang belum terbukti secara total\nakan memberimu keberanian untuk mengambil langkah besar ke masa depan,\nyang selama ini hanya kamu simpan sebagai catatan analisis dalam laci pikiranmu.",
+    identity_signal: "melihat dunia secara realistis",
+    expression_style: "menganalisis situasi berdasarkan fakta",
+    decision_pattern: "logika praktis",
+    stress_pattern: "sinis terhadap optimisme berlebihan",
+    mirror_narrative:
+      "kamu melihat dunia apa adanya tanpa terlalu banyak ilusi. pendekatan realistismu sering membantu orang lain menghindari kesalahan besar.",
+    inner_tension:
+      "melihat terlalu jelas sisi realistis dunia kadang membuatmu sulit percaya pada kemungkinan baru.",
+    growth_direction:
+      "memberi ruang bagi harapan dan eksperimen akan memperkaya cara pandangmu tanpa menghilangkan ketajaman analisismu.",
     artifact_family: "signal",
     theme: "ground"
   }
