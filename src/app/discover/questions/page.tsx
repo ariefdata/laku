@@ -62,7 +62,13 @@ export default function QuestionsFlow() {
 
 
   return (
-    <div className="w-full flex-1 flex flex-col justify-center min-h-[60vh] max-w-2xl mx-auto px-4 overflow-hidden relative">
+    <motion.div 
+      initial={{ opacity: 0, y: 10 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.6 }}
+      className="w-full flex-1 flex flex-col justify-center min-h-[60vh] max-w-2xl mx-auto px-4 overflow-hidden relative"
+    >
+
       <div className="mb-12 flex items-center justify-between">
         <button 
           onClick={handleBack}
@@ -107,6 +113,6 @@ export default function QuestionsFlow() {
           </div>
         </motion.div>
       </AnimatePresence>
-    </div>
+    </motion.div>
   );
 }

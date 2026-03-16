@@ -1,10 +1,18 @@
+"use client";
+
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
+import { motion } from "framer-motion";
 
 export default function Home() {
   return (
-    <main className="min-h-screen w-full flex flex-col items-center justify-center p-6 md:p-12 bg-[#000000] text-[#F0F0F0]">
-      <div className="max-w-xl mx-auto space-y-24 text-center">
+    <main className="min-h-screen w-full flex flex-col items-center justify-center p-6 md:p-12 text-[#F0F0F0] relative overflow-hidden">
+      <motion.div 
+        initial={{ opacity: 0, y: 10 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.6 }}
+        className="max-w-xl mx-auto space-y-16 text-center"
+      >
         {/* HERO SECTION */}
         <section className="space-y-6">
           <h1 className="font-serif text-4xl md:text-5xl tracking-wide leading-tight">
@@ -15,6 +23,8 @@ export default function Home() {
           </p>
         </section>
 
+        <div className="laku-divider" />
+
         {/* CONTEXT SECTION */}
         <section className="space-y-6">
           <p className="text-sm md:text-base text-gray-300 font-sans tracking-wide leading-relaxed">
@@ -24,6 +34,8 @@ export default function Home() {
             Bukan untuk meramal masa depan, melainkan untuk memahami bagaimana kamu bergerak di dalam hidup.
           </p>
         </section>
+
+        <div className="laku-divider" />
 
         {/* CTA SECTION */}
         <div className="pt-4 flex flex-col items-center space-y-6">
@@ -39,8 +51,9 @@ export default function Home() {
             Sebuah Perjalanan Refleksi
           </p>
         </div>
-      </div>
+      </motion.div>
     </main>
   );
 }
+
 

@@ -15,11 +15,12 @@ export const ThemeWrapper = ({ children }: { children: React.ReactNode }) => {
 
   if (!mounted) {
     return (
-      <div className="min-h-screen w-full bg-[#000000] text-[#F0F0F0] flex flex-col items-center justify-center p-6 md:p-12 transition-colors duration-1000">
+      <div className="min-h-screen w-full bg-transparent text-[#F0F0F0] flex flex-col items-center justify-center p-6 md:p-12 transition-colors duration-1000">
         {children}
       </div>
     );
   }
+
 
   const currentThemeColors = THEME_COLORS[state.currentTheme] || THEME_COLORS.void;
 

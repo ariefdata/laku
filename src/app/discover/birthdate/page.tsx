@@ -4,13 +4,22 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { useDiscovery } from "@/context/DiscoveryContext";
 import { ArrowRight } from "lucide-react";
+import { motion } from "framer-motion";
+
+const INDONESIAN_MONTHS = [
+  "Januari", "Februari", "Maret", "April", "Mei", "Juni",
+  "Juli", "Agustus", "September", "Oktober", "November", "Desember"
+];
+
+const DAYS = Array.from({ length: 31 }, (_, i) => (i + 1).toString());
+const YEARS = Array.from({ length: 2020 - 1970 + 1 }, (_, i) => (1970 + i).toString()).reverse();
 
 export default function BirthdateInput() {
   const router = useRouter();
   const { setBirthdate } = useDiscovery();
-  const [day, setDay] = useState("");
-  const [month, setMonth] = useState("");
-  const [year, setYear] = useState("");
+  const [day, setDay] = useState("1");
+  const [month, setMonth] = useState("1");
+  const [year, setYear] = useState("1995");
   const [error, setError] = useState("");
 
   const getFullDate = () => {
@@ -20,7 +29,6 @@ export default function BirthdateInput() {
     const y = parseInt(year);
     const date = new Date(y, m, d);
     
-    // Validate if the date is real (e.g., not Feb 31)
     if (date.getFullYear() === y && date.getMonth() === m && date.getDate() === d) {
       return date;
     }
@@ -38,18 +46,17 @@ export default function BirthdateInput() {
       return;
     }
     
-    // Basic year range validation for realistic birthdates
-    if (dateObj.getFullYear() < 1900 || dateObj.getFullYear() > new Date().getFullYear()) {
-      setError("Tahun tidak valid.");
-      return;
-    }
-
     setBirthdate(dateObj);
     router.push("/discover/questions");
   };
 
   return (
-    <div className="w-full h-full flex flex-col justify-center max-w-md mx-auto min-h-[60vh] px-4">
+    <motion.div 
+      initial={{ opacity: 0, y: 10 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.6 }}
+      className="w-full h-full flex flex-col justify-center max-w-md mx-auto min-h-[60vh] px-4"
+    >
         <h2 className="font-serif text-3xl md:text-4xl tracking-wide mb-12 text-center text-white/90">
           Kapan Perjalananmu Dimulai?
         </h2>
@@ -64,47 +71,55 @@ export default function BirthdateInput() {
                 </div>
                 
                 <div className="flex items-center justify-center gap-4">
-                  <input 
-                    type="number"
-                    placeholder="17"
+                  <select 
                     value={day}
                     onChange={(e) => {
-                      setDay(e.target.value.slice(0, 2));
+                      setDay(e.target.value);
                       setError("");
                     }}
-                    className="w-16 bg-transparent border-b border-white/20 pb-2 text-2xl md:text-3xl focus:outline-none focus:border-white transition-all duration-300 font-serif text-center placeholder:text-white/10"
+                    className="w-16 bg-transparent border-b border-white/20 pb-2 text-2xl md:text-3xl focus:outline-none focus:border-white transition-all duration-300 font-serif text-center text-white/80"
                     required
-                  />
-                  <span className="text-white/20 text-xl">/</span>
-                  <input 
-                    type="number"
-                    placeholder="08"
+                  >
+                    {DAYS.map(d => (
+                      <option key={d} value={d} className="bg-neutral-900 text-white">{d}</option>
+                    ))}
+                  </select>
+
+                  <select 
                     value={month}
                     onChange={(e) => {
-                      setMonth(e.target.value.slice(0, 2));
+                      setMonth(e.target.value);
                       setError("");
                     }}
-                    className="w-16 bg-transparent border-b border-white/20 pb-2 text-2xl md:text-3xl focus:outline-none focus:border-white transition-all duration-300 font-serif text-center placeholder:text-white/10"
+                    className="flex-1 bg-transparent border-b border-white/20 pb-2 text-lg md:text-xl focus:outline-none focus:border-white transition-all duration-300 font-serif text-center text-white/80"
                     required
-                  />
-                  <span className="text-white/20 text-xl">/</span>
-                  <input 
-                    type="number"
-                    placeholder="1998"
+                  >
+                    {INDONESIAN_MONTHS.map((m, idx) => (
+                      <option key={m} value={idx + 1} className="bg-neutral-900 text-white">
+                        {m}
+                      </option>
+                    ))}
+                  </select>
+
+                  <select 
                     value={year}
                     onChange={(e) => {
-                      setYear(e.target.value.slice(0, 4));
+                      setYear(e.target.value);
                       setError("");
                     }}
-                    className="w-24 bg-transparent border-b border-white/20 pb-2 text-2xl md:text-3xl focus:outline-none focus:border-white transition-all duration-300 font-serif text-center placeholder:text-white/10"
+                    className="w-24 bg-transparent border-b border-white/20 pb-2 text-2xl md:text-3xl focus:outline-none focus:border-white transition-all duration-300 font-serif text-center text-white/80"
                     required
-                  />
+                  >
+                    {YEARS.map(y => (
+                      <option key={y} value={y} className="bg-neutral-900 text-white">{y}</option>
+                    ))}
+                  </select>
                 </div>
 
                 <div className="h-12 flex flex-col items-center justify-center">
                   {selectedDate && (
                     <div className="text-center animate-in fade-in slide-in-from-top-2 duration-700">
-                      <p className="text-[9px] uppercase tracking-[0.2em] text-gray-500 mb-1">Terbaca sebagai:</p>
+                      <p className="text-[9px] uppercase tracking-[0.2em] text-gray-500 mb-1">Tanggal yang kamu pilih:</p>
                       <p className="text-base text-gray-300 font-serif italic text-white/80">
                         {selectedDate.toLocaleDateString('id-ID', {
                           day: 'numeric',
@@ -126,7 +141,8 @@ export default function BirthdateInput() {
               <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
             </button>
         </form>
-    </div>
+    </motion.div>
   );
 }
+
 

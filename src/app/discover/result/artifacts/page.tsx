@@ -38,9 +38,8 @@ export default function ArtifactVariationsPage() {
   const displayArtifacts = [...familyArtifacts, ...otherArtifacts];
 
   return (
-    <main className="min-h-screen w-full bg-[#0E0E0E] text-[#EDEAE3] py-16 px-6 relative overflow-hidden">
-      {/* Subtle Background Glow */}
-      <div className={`absolute top-0 right-0 w-[500px] h-[500px] rounded-full opacity-[0.03] blur-[120px] ${themeColors.accent === 'white' ? 'bg-white' : 'bg-white'}`}></div>
+    <main className="min-h-screen w-full text-[#EDEAE3] py-16 px-6 relative overflow-hidden">
+
       
       <div className="max-w-4xl mx-auto space-y-16 relative z-10">
         <header className="space-y-6">

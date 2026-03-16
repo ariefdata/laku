@@ -28,8 +28,12 @@ export default function RootLayout({
   return (
     <html lang="id" className={`${playfair.variable} ${inter.variable}`}>
       <body className="font-sans antialiased selection:bg-white/20">
-        {children}
+        <div className="laku-background" />
+        <div className="relative">
+          {children}
+        </div>
       </body>
+
     </html>
   );
 }
